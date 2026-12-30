@@ -1,8 +1,9 @@
 """Write the benchmark messages: python bench/make.py
 
-Every detail is made up, in ranges that aren't handed out as far as we know, so none can belong to
-a real person: mobile codes 036, 038 and 039, landlines and CNICs starting with 0, a bank called
-ZZZZ, passports starting with ZZ, example.com addresses and the card networks' test numbers.
+Every detail is made up. Phones, CNICs, IBANs, passports, emails and cards come from ranges that
+aren't handed out as far as we know: mobile codes 036, 038 and 039, landlines and CNICs starting
+with 0, a bank called ZZZZ, passports starting with ZZ, example.com and the card networks' test
+numbers. Account numbers and NTNs have no such range, so they are random digits with no bank named.
 """
 
 import json
