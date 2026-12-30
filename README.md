@@ -15,7 +15,7 @@ Hide personal details before text goes to an AI, and put them back in the answer
 | Bank cards | The check digit has to fit, unless a word like "card" is nearby |
 | Email addresses | |
 
-Names, a measured miss rate, the API and the web page come next.
+Names, addresses, the API and the web page come next.
 
 ## Use it from Python
 
@@ -30,6 +30,10 @@ restore(answer, masked.labels)  # "I'll call 0300-0000000 about 35202-0000000-0.
 ```
 
 `masked.labels` holds the real details, so keep it on your computer.
+
+## How much it misses
+
+**55% of the details in the tuning messages**, because names and addresses aren't covered yet. Presidio on its own misses 31%, with about one false alarm per message. This tool has none so far. All the numbers and their limits are in [docs/RESULTS.md](docs/RESULTS.md).
 
 ## Run the tests
 
