@@ -1,0 +1,14 @@
+AoA {first} bhai, mera shanakhti card number {cnic} hai, form bhar dein please
+{first} ko {phone} pe call kar lena, wo ghar pe hoga
+paise is account mein bhej dein {account} title {person}
+mera naam {person} hai aur mein {address} mein rehti hoon
+{first} baji ka number {phone} hai, unse pooch lein kab aana hai
+easypaisa {phone} pe 2500 bhej diye hain, trx id 98765432101
+ammi keh rahi hain {first} aur {first2} dono shaadi pe aayenge 14 tareekh ko
+IBAN yeh hai {iban} naam {person}, jaldi bhej dein
+meri paidaish {dob} ki hai aur cnic {cnic}
+parcel {address} pe bhej dein, wahan {first} receive kar lega
+kal 3 baje milte hain, 1500 rupay le aana
+bijli ka bill 12450 aaya hai is mahine, last date 15-01-2027 hai
+card number {card} hai lekin abhi block hai, {first} se baat karo
+email kar dein {email} pe, {person} ke naam se

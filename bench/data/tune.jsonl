@@ -1,0 +1,222 @@
+{"id": "tune-en-1-1", "language": "en", "text": "Dear Nadia Raza, your CNIC 09263-9417314-1 has been verified. For help call 042-111-000-000.", "spans": [[5, 15, "person"], [27, 42, "cnic"]]}
+{"id": "tune-en-1-2", "language": "en", "text": "Dear Usman Khan, your CNIC 0214839078392 has been verified. For help call 042-111-000-000.", "spans": [[5, 15, "person"], [27, 40, "cnic"]]}
+{"id": "tune-en-1-3", "language": "en", "text": "Dear Ahmed Qureshi, your CNIC 01278-1035992-2 has been verified. For help call 042-111-000-000.", "spans": [[5, 18, "person"], [30, 45, "cnic"]]}
+{"id": "tune-en-1-4", "language": "en", "text": "Dear Maryam Qureshi, your CNIC 06673-0532460-8 has been verified. For help call 042-111-000-000.", "spans": [[5, 19, "person"], [31, 46, "cnic"]]}
+{"id": "tune-en-1-5", "language": "en", "text": "Dear Sana Awan, your CNIC 08356-6999732-0 has been verified. For help call 042-111-000-000.", "spans": [[5, 14, "person"], [26, 41, "cnic"]]}
+{"id": "tune-en-1-6", "language": "en", "text": "Dear Nadia Qureshi, your CNIC 00868-2361995-4 has been verified. For help call 042-111-000-000.", "spans": [[5, 18, "person"], [30, 45, "cnic"]]}
+{"id": "tune-en-2-1", "language": "en", "text": "Dear Customer, PKR 5,000.00 sent to Fatima Qureshi A/C 24008552119 on 30-12-2026 14:05. TID 123456789012.", "spans": [[36, 50, "person"], [55, 66, "account"]]}
+{"id": "tune-en-2-2", "language": "en", "text": "Dear Customer, PKR 5,000.00 sent to Ahmed Khan A/C 05541384031 on 30-12-2026 14:05. TID 123456789012.", "spans": [[36, 46, "person"], [51, 62, "account"]]}
+{"id": "tune-en-2-3", "language": "en", "text": "Dear Customer, PKR 5,000.00 sent to Ahmed Hussain A/C 0805-9202-657864-79-1 on 30-12-2026 14:05. TID 123456789012.", "spans": [[36, 49, "person"], [54, 75, "account"]]}
+{"id": "tune-en-2-4", "language": "en", "text": "Dear Customer, PKR 5,000.00 sent to Ayesha Khan A/C 80536642851 on 30-12-2026 14:05. TID 123456789012.", "spans": [[36, 47, "person"], [52, 63, "account"]]}
+{"id": "tune-en-2-5", "language": "en", "text": "Dear Customer, PKR 5,000.00 sent to Zainab Qureshi A/C 13904556221 on 30-12-2026 14:05. TID 123456789012.", "spans": [[36, 50, "person"], [55, 66, "account"]]}
+{"id": "tune-en-2-6", "language": "en", "text": "Dear Customer, PKR 5,000.00 sent to Sana Siddiqui A/C 9333-3802-325957-43-1 on 30-12-2026 14:05. TID 123456789012.", "spans": [[36, 49, "person"], [54, 75, "account"]]}
+{"id": "tune-en-3-1", "language": "en", "text": "Hi, this is Sana Malik. Please send the invoice to imran.butt@example.com or WhatsApp me on 0399-2996710.", "spans": [[12, 22, "person"], [51, 73, "email"], [92, 104, "phone"]]}
+{"id": "tune-en-3-2", "language": "en", "text": "Hi, this is Maryam Awan. Please send the invoice to ayesha.malik@example.com or WhatsApp me on 042-03756766.", "spans": [[12, 23, "person"], [52, 76, "email"], [95, 107, "phone"]]}
+{"id": "tune-en-3-3", "language": "en", "text": "Hi, this is Usman Hussain. Please send the invoice to kashif.qureshi@example.com or WhatsApp me on 0092394 9882083.", "spans": [[12, 25, "person"], [54, 80, "email"], [99, 114, "phone"]]}
+{"id": "tune-en-3-4", "language": "en", "text": "Hi, this is Bilal Siddiqui. Please send the invoice to kashif.raza@example.com or WhatsApp me on 0387-1518069.", "spans": [[12, 26, "person"], [55, 78, "email"], [97, 109, "phone"]]}
+{"id": "tune-en-3-5", "language": "en", "text": "Hi, this is Fatima Butt. Please send the invoice to ayesha_siddiqui@example.com or WhatsApp me on +92360 7760313.", "spans": [[12, 23, "person"], [52, 79, "email"], [98, 112, "phone"]]}
+{"id": "tune-en-3-6", "language": "en", "text": "Hi, this is Kashif Hussain. Please send the invoice to ayeshamalik@example.com or WhatsApp me on +92 3906105242.", "spans": [[12, 26, "person"], [55, 78, "email"], [97, 111, "phone"]]}
+{"id": "tune-en-4-1", "language": "en", "text": "Name: Fatima Siddiqui\nCNIC: 0744413266579\nDate of birth: 24 July 1965\nAddress: House 263, Street 4, Saddar, Rawalpindi", "spans": [[6, 21, "person"], [28, 41, "cnic"], [57, 69, "dob"], [79, 118, "address"]]}
+{"id": "tune-en-4-2", "language": "en", "text": "Name: Ayesha Hussain\nCNIC: 0791230338086\nDate of birth: 1/12/1994\nAddress: H# 359, St 6, F-8/3, Islamabad", "spans": [[6, 20, "person"], [27, 40, "cnic"], [56, 65, "dob"], [75, 105, "address"]]}
+{"id": "tune-en-4-3", "language": "en", "text": "Name: Fatima Hussain\nCNIC: 00123-1218991-0\nDate of birth: 18-08-2000\nAddress: H# 41, St 27, F-8/3, Islamabad", "spans": [[6, 20, "person"], [27, 42, "cnic"], [58, 68, "dob"], [78, 108, "address"]]}
+{"id": "tune-en-4-4", "language": "en", "text": "Name: Imran Qureshi\nCNIC: 01810-0929020-4\nDate of birth: 13 July 1978\nAddress: House 220, Street 11, Saddar, Rawalpindi", "spans": [[6, 19, "person"], [26, 41, "cnic"], [57, 69, "dob"], [79, 119, "address"]]}
+{"id": "tune-en-4-5", "language": "en", "text": "Name: Hamza Malik\nCNIC: 0904858457278\nDate of birth: 13 October 1980\nAddress: H# 33, St 51, Gulberg III, Lahore", "spans": [[6, 17, "person"], [24, 37, "cnic"], [53, 68, "dob"], [78, 111, "address"]]}
+{"id": "tune-en-4-6", "language": "en", "text": "Name: Hamza Hussain\nCNIC: 04862-6198147-0\nDate of birth: 7 March 1971\nAddress: H# 32, St 56, Saddar, Rawalpindi", "spans": [[6, 19, "person"], [26, 41, "cnic"], [57, 69, "dob"], [79, 111, "address"]]}
+{"id": "tune-en-5-1", "language": "en", "text": "Please deliver order #4500123456 to H# 102, St 8, Gulberg III, Lahore. Call Sana at 0092381 5727440 on arrival.", "spans": [[36, 69, "address"], [76, 80, "person"], [84, 99, "phone"]]}
+{"id": "tune-en-5-2", "language": "en", "text": "Please deliver order #4500123456 to House 156, Street 60, Saddar, Rawalpindi. Call Imran at +92398-8099734 on arrival.", "spans": [[36, 76, "address"], [83, 88, "person"], [92, 106, "phone"]]}
+{"id": "tune-en-5-3", "language": "en", "text": "Please deliver order #4500123456 to House 145, Street 8, Saddar, Rawalpindi. Call Nadia at 0368-3227439 on arrival.", "spans": [[36, 75, "address"], [82, 87, "person"], [91, 103, "phone"]]}
+{"id": "tune-en-5-4", "language": "en", "text": "Please deliver order #4500123456 to H# 256, St 40, Gulberg III, Lahore. Call Zainab at +92 362 8775070 on arrival.", "spans": [[36, 70, "address"], [77, 83, "person"], [87, 102, "phone"]]}
+{"id": "tune-en-5-5", "language": "en", "text": "Please deliver order #4500123456 to H# 231, St 47, Gulberg III, Lahore. Call Kashif at 0362-8819855 on arrival.", "spans": [[36, 70, "address"], [77, 83, "person"], [87, 99, "phone"]]}
+{"id": "tune-en-5-6", "language": "en", "text": "Please deliver order #4500123456 to H# 315, St 19, Saddar, Rawalpindi. Call Sana at 0092391 2467237 on arrival.", "spans": [[36, 69, "address"], [76, 80, "person"], [84, 99, "phone"]]}
+{"id": "tune-en-6-1", "language": "en", "text": "My card 4000 0566 5566 5556 was charged twice on 12/11/2026, Rs 18,450 each. Regards, Ayesha Butt", "spans": [[8, 27, "card"], [86, 97, "person"]]}
+{"id": "tune-en-6-2", "language": "en", "text": "My card 4000056655665556 was charged twice on 12/11/2026, Rs 18,450 each. Regards, Zainab Malik", "spans": [[8, 24, "card"], [83, 95, "person"]]}
+{"id": "tune-en-6-3", "language": "en", "text": "My card 4242424242424242 was charged twice on 12/11/2026, Rs 18,450 each. Regards, Zainab Malik", "spans": [[8, 24, "card"], [83, 95, "person"]]}
+{"id": "tune-en-6-4", "language": "en", "text": "My card 4242 4242 4242 4242 was charged twice on 12/11/2026, Rs 18,450 each. Regards, Sana Qureshi", "spans": [[8, 27, "card"], [86, 98, "person"]]}
+{"id": "tune-en-6-5", "language": "en", "text": "My card 4000 0566 5566 5556 was charged twice on 12/11/2026, Rs 18,450 each. Regards, Hamza Butt", "spans": [[8, 27, "card"], [86, 96, "person"]]}
+{"id": "tune-en-6-6", "language": "en", "text": "My card 4000 0566 5566 5556 was charged twice on 12/11/2026, Rs 18,450 each. Regards, Ahmed Qureshi", "spans": [[8, 27, "card"], [86, 99, "person"]]}
+{"id": "tune-en-7-1", "language": "en", "text": "Transfer the rent to IBAN PK13ZZZZ8162215650128286, account title Kashif Butt.", "spans": [[26, 50, "iban"], [66, 77, "person"]]}
+{"id": "tune-en-7-2", "language": "en", "text": "Transfer the rent to IBAN PK88 ZZZZ 7057 5336 6807 9805, account title Ahmed Malik.", "spans": [[26, 55, "iban"], [71, 82, "person"]]}
+{"id": "tune-en-7-3", "language": "en", "text": "Transfer the rent to IBAN PK35 ZZZZ 9711 9063 1058 9414, account title Bilal Khan.", "spans": [[26, 55, "iban"], [71, 81, "person"]]}
+{"id": "tune-en-7-4", "language": "en", "text": "Transfer the rent to IBAN PK61 ZZZZ 9740 7487 3651 4242, account title Kashif Raza.", "spans": [[26, 55, "iban"], [71, 82, "person"]]}
+{"id": "tune-en-7-5", "language": "en", "text": "Transfer the rent to IBAN PK75 ZZZZ 5019 3262 0742 2002, account title Maryam Qureshi.", "spans": [[26, 55, "iban"], [71, 85, "person"]]}
+{"id": "tune-en-7-6", "language": "en", "text": "Transfer the rent to IBAN PK44 ZZZZ 0128 1887 3447 7735, account title Ayesha Khan.", "spans": [[26, 55, "iban"], [71, 82, "person"]]}
+{"id": "tune-en-8-1", "language": "en", "text": "Maryam Butt and Usman Hussain will attend the meeting on Tuesday at 3:30 pm in Room 204.", "spans": [[0, 11, "person"], [16, 29, "person"]]}
+{"id": "tune-en-8-2", "language": "en", "text": "Ahmed Hussain and Ahmed Malik will attend the meeting on Tuesday at 3:30 pm in Room 204.", "spans": [[0, 13, "person"], [18, 29, "person"]]}
+{"id": "tune-en-8-3", "language": "en", "text": "Bilal Khan and Imran Siddiqui will attend the meeting on Tuesday at 3:30 pm in Room 204.", "spans": [[0, 10, "person"], [15, 29, "person"]]}
+{"id": "tune-en-8-4", "language": "en", "text": "Hamza Siddiqui and Ahmed Hussain will attend the meeting on Tuesday at 3:30 pm in Room 204.", "spans": [[0, 14, "person"], [19, 32, "person"]]}
+{"id": "tune-en-8-5", "language": "en", "text": "Kashif Raza and Fatima Awan will attend the meeting on Tuesday at 3:30 pm in Room 204.", "spans": [[0, 11, "person"], [16, 27, "person"]]}
+{"id": "tune-en-8-6", "language": "en", "text": "Imran Awan and Bilal Khan will attend the meeting on Tuesday at 3:30 pm in Room 204.", "spans": [[0, 10, "person"], [15, 25, "person"]]}
+{"id": "tune-en-9-1", "language": "en", "text": "The patient, Bilal Khan, was born on 28-11-1983 and lives at H# 208, St 27, Saddar, Rawalpindi.", "spans": [[13, 23, "person"], [37, 47, "dob"], [61, 94, "address"]]}
+{"id": "tune-en-9-2", "language": "en", "text": "The patient, Maryam Qureshi, was born on 17-07-1997 and lives at House 304, Street 22, Gulberg III, Lahore.", "spans": [[13, 27, "person"], [41, 51, "dob"], [65, 106, "address"]]}
+{"id": "tune-en-9-3", "language": "en", "text": "The patient, Imran Siddiqui, was born on 02-08-2008 and lives at H# 336, St 31, F-8/3, Islamabad.", "spans": [[13, 27, "person"], [41, 51, "dob"], [65, 96, "address"]]}
+{"id": "tune-en-9-4", "language": "en", "text": "The patient, Zainab Raza, was born on 11 December 1994 and lives at House 382, Street 59, F-8/3, Islamabad.", "spans": [[13, 24, "person"], [38, 54, "dob"], [68, 106, "address"]]}
+{"id": "tune-en-9-5", "language": "en", "text": "The patient, Bilal Malik, was born on 10-02-1969 and lives at H# 236, St 38, Gulberg III, Lahore.", "spans": [[13, 24, "person"], [38, 48, "dob"], [62, 96, "address"]]}
+{"id": "tune-en-9-6", "language": "en", "text": "The patient, Nadia Hussain, was born on 3/5/1980 and lives at House 25, Street 24, Gulberg III, Lahore.", "spans": [[13, 26, "person"], [40, 48, "dob"], [62, 102, "address"]]}
+{"id": "tune-en-10-1", "language": "en", "text": "Passport no. ZZ4523412 was issued to Ayesha Hussain. Tracking number 8964000123456.", "spans": [[13, 22, "passport"], [37, 51, "person"]]}
+{"id": "tune-en-10-2", "language": "en", "text": "Passport no. ZZ0139742 was issued to Ayesha Malik. Tracking number 8964000123456.", "spans": [[13, 22, "passport"], [37, 49, "person"]]}
+{"id": "tune-en-10-3", "language": "en", "text": "Passport no. ZZ1781898 was issued to Fatima Awan. Tracking number 8964000123456.", "spans": [[13, 22, "passport"], [37, 48, "person"]]}
+{"id": "tune-en-10-4", "language": "en", "text": "Passport no. ZZ1983356 was issued to Nadia Awan. Tracking number 8964000123456.", "spans": [[13, 22, "passport"], [37, 47, "person"]]}
+{"id": "tune-en-10-5", "language": "en", "text": "Passport no. ZZ0451169 was issued to Kashif Khan. Tracking number 8964000123456.", "spans": [[13, 22, "passport"], [37, 48, "person"]]}
+{"id": "tune-en-10-6", "language": "en", "text": "Passport no. ZZ0254334 was issued to Fatima Butt. Tracking number 8964000123456.", "spans": [[13, 22, "passport"], [37, 48, "person"]]}
+{"id": "tune-en-11-1", "language": "en", "text": "NTN 4731775-8 is registered to Bilal Butt. Invoice 2026-00045, total Rs 1,250,000.", "spans": [[4, 13, "ntn"], [31, 41, "person"]]}
+{"id": "tune-en-11-2", "language": "en", "text": "NTN 5236760-9 is registered to Bilal Khan. Invoice 2026-00045, total Rs 1,250,000.", "spans": [[4, 13, "ntn"], [31, 41, "person"]]}
+{"id": "tune-en-11-3", "language": "en", "text": "NTN 9610212-8 is registered to Kashif Qureshi. Invoice 2026-00045, total Rs 1,250,000.", "spans": [[4, 13, "ntn"], [31, 45, "person"]]}
+{"id": "tune-en-11-4", "language": "en", "text": "NTN 5137484-7 is registered to Fatima Raza. Invoice 2026-00045, total Rs 1,250,000.", "spans": [[4, 13, "ntn"], [31, 42, "person"]]}
+{"id": "tune-en-11-5", "language": "en", "text": "NTN 1399375-2 is registered to Bilal Malik. Invoice 2026-00045, total Rs 1,250,000.", "spans": [[4, 13, "ntn"], [31, 42, "person"]]}
+{"id": "tune-en-11-6", "language": "en", "text": "NTN 4410237-9 is registered to Sana Qureshi. Invoice 2026-00045, total Rs 1,250,000.", "spans": [[4, 13, "ntn"], [31, 43, "person"]]}
+{"id": "tune-en-12-1", "language": "en", "text": "Our office in Lahore is closed on Friday. The helpline is 021-111-000-000 and the code is 4521.", "spans": []}
+{"id": "tune-en-13-1", "language": "en", "text": "The quarterly report shows sales of 3,000,000 units, up 12% since 2024.", "spans": []}
+{"id": "tune-en-14-1", "language": "en", "text": "Can Ahmed reset the password for bilal_qureshi@example.com? The ticket number is 3000456789.", "spans": [[4, 9, "person"], [33, 58, "email"]]}
+{"id": "tune-en-14-2", "language": "en", "text": "Can Ayesha reset the password for ahmedmalik@example.com? The ticket number is 3000456789.", "spans": [[4, 10, "person"], [34, 56, "email"]]}
+{"id": "tune-en-14-3", "language": "en", "text": "Can Fatima reset the password for ayeshaawan@example.com? The ticket number is 3000456789.", "spans": [[4, 10, "person"], [34, 56, "email"]]}
+{"id": "tune-en-14-4", "language": "en", "text": "Can Kashif reset the password for imran.qureshi@example.com? The ticket number is 3000456789.", "spans": [[4, 10, "person"], [34, 59, "email"]]}
+{"id": "tune-en-14-5", "language": "en", "text": "Can Imran reset the password for ahmed_siddiqui@example.com? The ticket number is 3000456789.", "spans": [[4, 9, "person"], [33, 59, "email"]]}
+{"id": "tune-en-14-6", "language": "en", "text": "Can Maryam reset the password for kashif_malik@example.com? The ticket number is 3000456789.", "spans": [[4, 10, "person"], [34, 58, "email"]]}
+{"id": "tune-roman-1-1", "language": "roman", "text": "AoA Zainab bhai, mera shanakhti card number 09167-5678259-5 hai, form bhar dein please", "spans": [[4, 10, "person"], [44, 59, "cnic"]]}
+{"id": "tune-roman-1-2", "language": "roman", "text": "AoA nadia bhai, mera shanakhti card number 05211-5989748-8 hai, form bhar dein please", "spans": [[4, 9, "person"], [43, 58, "cnic"]]}
+{"id": "tune-roman-1-3", "language": "roman", "text": "AoA Hamza bhai, mera shanakhti card number 05365-5894994-1 hai, form bhar dein please", "spans": [[4, 9, "person"], [43, 58, "cnic"]]}
+{"id": "tune-roman-1-4", "language": "roman", "text": "AoA hamza bhai, mera shanakhti card number 02062-8202522-5 hai, form bhar dein please", "spans": [[4, 9, "person"], [43, 58, "cnic"]]}
+{"id": "tune-roman-1-5", "language": "roman", "text": "AoA usman bhai, mera shanakhti card number 09721-7378246-5 hai, form bhar dein please", "spans": [[4, 9, "person"], [43, 58, "cnic"]]}
+{"id": "tune-roman-1-6", "language": "roman", "text": "AoA ahmed bhai, mera shanakhti card number 04895 8817247 2 hai, form bhar dein please", "spans": [[4, 9, "person"], [43, 58, "cnic"]]}
+{"id": "tune-roman-2-1", "language": "roman", "text": "Fatima ko +92361-6999899 pe call kar lena, wo ghar pe hoga", "spans": [[0, 6, "person"], [10, 24, "phone"]]}
+{"id": "tune-roman-2-2", "language": "roman", "text": "Sana ko 03856443416 pe call kar lena, wo ghar pe hoga", "spans": [[0, 4, "person"], [8, 19, "phone"]]}
+{"id": "tune-roman-2-3", "language": "roman", "text": "Imran ko +923616244487 pe call kar lena, wo ghar pe hoga", "spans": [[0, 5, "person"], [9, 22, "phone"]]}
+{"id": "tune-roman-2-4", "language": "roman", "text": "zainab ko +92 381 1283641 pe call kar lena, wo ghar pe hoga", "spans": [[0, 6, "person"], [10, 25, "phone"]]}
+{"id": "tune-roman-2-5", "language": "roman", "text": "ahmed ko 042 01411626 pe call kar lena, wo ghar pe hoga", "spans": [[0, 5, "person"], [9, 21, "phone"]]}
+{"id": "tune-roman-2-6", "language": "roman", "text": "fatima ko 0399 2804309 pe call kar lena, wo ghar pe hoga", "spans": [[0, 6, "person"], [10, 22, "phone"]]}
+{"id": "tune-roman-3-1", "language": "roman", "text": "paise is account mein bhej dein 26899237459 title Nadia Qureshi", "spans": [[32, 43, "account"], [50, 63, "person"]]}
+{"id": "tune-roman-3-2", "language": "roman", "text": "paise is account mein bhej dein 97518219052203 title nadia hussain", "spans": [[32, 46, "account"], [53, 66, "person"]]}
+{"id": "tune-roman-3-3", "language": "roman", "text": "paise is account mein bhej dein 37202141537 title sana awan", "spans": [[32, 43, "account"], [50, 59, "person"]]}
+{"id": "tune-roman-3-4", "language": "roman", "text": "paise is account mein bhej dein 70328059743984 title imran hussain", "spans": [[32, 46, "account"], [53, 66, "person"]]}
+{"id": "tune-roman-3-5", "language": "roman", "text": "paise is account mein bhej dein 82456218388 title Nadia Hussain", "spans": [[32, 43, "account"], [50, 63, "person"]]}
+{"id": "tune-roman-3-6", "language": "roman", "text": "paise is account mein bhej dein 87761464242 title Bilal Khan", "spans": [[32, 43, "account"], [50, 60, "person"]]}
+{"id": "tune-roman-4-1", "language": "roman", "text": "mera naam bilal siddiqui hai aur mein h# 269, st 20, f-8/3, islamabad mein rehti hoon", "spans": [[10, 24, "person"], [38, 69, "address"]]}
+{"id": "tune-roman-4-2", "language": "roman", "text": "mera naam sana butt hai aur mein h# 136, st 50, gulberg iii, lahore mein rehti hoon", "spans": [[10, 19, "person"], [33, 67, "address"]]}
+{"id": "tune-roman-4-3", "language": "roman", "text": "mera naam maryam awan hai aur mein h# 98, st 59, saddar, rawalpindi mein rehti hoon", "spans": [[10, 21, "person"], [35, 67, "address"]]}
+{"id": "tune-roman-4-4", "language": "roman", "text": "mera naam zainab butt hai aur mein house 213, street 43, f-8/3, islamabad mein rehti hoon", "spans": [[10, 21, "person"], [35, 73, "address"]]}
+{"id": "tune-roman-4-5", "language": "roman", "text": "mera naam zainab butt hai aur mein House 380, Street 60, F-8/3, Islamabad mein rehti hoon", "spans": [[10, 21, "person"], [35, 73, "address"]]}
+{"id": "tune-roman-4-6", "language": "roman", "text": "mera naam Hamza Qureshi hai aur mein h# 381, st 20, gulberg iii, lahore mein rehti hoon", "spans": [[10, 23, "person"], [37, 71, "address"]]}
+{"id": "tune-roman-5-1", "language": "roman", "text": "bilal baji ka number 0360 4208281 hai, unse pooch lein kab aana hai", "spans": [[0, 5, "person"], [21, 33, "phone"]]}
+{"id": "tune-roman-5-2", "language": "roman", "text": "sana baji ka number 0382 7633940 hai, unse pooch lein kab aana hai", "spans": [[0, 4, "person"], [20, 32, "phone"]]}
+{"id": "tune-roman-5-3", "language": "roman", "text": "nadia baji ka number 0092387 2383374 hai, unse pooch lein kab aana hai", "spans": [[0, 5, "person"], [21, 36, "phone"]]}
+{"id": "tune-roman-5-4", "language": "roman", "text": "kashif baji ka number 03856310409 hai, unse pooch lein kab aana hai", "spans": [[0, 6, "person"], [22, 33, "phone"]]}
+{"id": "tune-roman-5-5", "language": "roman", "text": "Bilal baji ka number 03841356908 hai, unse pooch lein kab aana hai", "spans": [[0, 5, "person"], [21, 32, "phone"]]}
+{"id": "tune-roman-5-6", "language": "roman", "text": "maryam baji ka number 0361 1361966 hai, unse pooch lein kab aana hai", "spans": [[0, 6, "person"], [22, 34, "phone"]]}
+{"id": "tune-roman-6-1", "language": "roman", "text": "easypaisa 0092387-9680688 pe 2500 bhej diye hain, trx id 98765432101", "spans": [[10, 25, "phone"]]}
+{"id": "tune-roman-6-2", "language": "roman", "text": "easypaisa 03664672067 pe 2500 bhej diye hain, trx id 98765432101", "spans": [[10, 21, "phone"]]}
+{"id": "tune-roman-6-3", "language": "roman", "text": "easypaisa +92369-2215792 pe 2500 bhej diye hain, trx id 98765432101", "spans": [[10, 24, "phone"]]}
+{"id": "tune-roman-6-4", "language": "roman", "text": "easypaisa 03613141925 pe 2500 bhej diye hain, trx id 98765432101", "spans": [[10, 21, "phone"]]}
+{"id": "tune-roman-6-5", "language": "roman", "text": "easypaisa +92393-4911607 pe 2500 bhej diye hain, trx id 98765432101", "spans": [[10, 24, "phone"]]}
+{"id": "tune-roman-6-6", "language": "roman", "text": "easypaisa 042 02505913 pe 2500 bhej diye hain, trx id 98765432101", "spans": [[10, 22, "phone"]]}
+{"id": "tune-roman-7-1", "language": "roman", "text": "ammi keh rahi hain Hamza aur maryam dono shaadi pe aayenge 14 tareekh ko", "spans": [[19, 24, "person"], [29, 35, "person"]]}
+{"id": "tune-roman-7-2", "language": "roman", "text": "ammi keh rahi hain Usman aur hamza dono shaadi pe aayenge 14 tareekh ko", "spans": [[19, 24, "person"], [29, 34, "person"]]}
+{"id": "tune-roman-7-3", "language": "roman", "text": "ammi keh rahi hain nadia aur ayesha dono shaadi pe aayenge 14 tareekh ko", "spans": [[19, 24, "person"], [29, 35, "person"]]}
+{"id": "tune-roman-7-4", "language": "roman", "text": "ammi keh rahi hain Imran aur fatima dono shaadi pe aayenge 14 tareekh ko", "spans": [[19, 24, "person"], [29, 35, "person"]]}
+{"id": "tune-roman-7-5", "language": "roman", "text": "ammi keh rahi hain Bilal aur Fatima dono shaadi pe aayenge 14 tareekh ko", "spans": [[19, 24, "person"], [29, 35, "person"]]}
+{"id": "tune-roman-7-6", "language": "roman", "text": "ammi keh rahi hain zainab aur maryam dono shaadi pe aayenge 14 tareekh ko", "spans": [[19, 25, "person"], [30, 36, "person"]]}
+{"id": "tune-roman-8-1", "language": "roman", "text": "IBAN yeh hai PK13ZZZZ7876398743984834 naam Fatima Siddiqui, jaldi bhej dein", "spans": [[13, 37, "iban"], [43, 58, "person"]]}
+{"id": "tune-roman-8-2", "language": "roman", "text": "IBAN yeh hai PK07 ZZZZ 1308 1272 2587 3464 naam Bilal Siddiqui, jaldi bhej dein", "spans": [[13, 42, "iban"], [48, 62, "person"]]}
+{"id": "tune-roman-8-3", "language": "roman", "text": "IBAN yeh hai PK94ZZZZ3181796339900058 naam Usman Siddiqui, jaldi bhej dein", "spans": [[13, 37, "iban"], [43, 57, "person"]]}
+{"id": "tune-roman-8-4", "language": "roman", "text": "IBAN yeh hai PK67ZZZZ2873032120176586 naam Bilal Raza, jaldi bhej dein", "spans": [[13, 37, "iban"], [43, 53, "person"]]}
+{"id": "tune-roman-8-5", "language": "roman", "text": "IBAN yeh hai PK79ZZZZ4180716682150578 naam kashif butt, jaldi bhej dein", "spans": [[13, 37, "iban"], [43, 54, "person"]]}
+{"id": "tune-roman-8-6", "language": "roman", "text": "IBAN yeh hai PK64ZZZZ9909862820909613 naam Kashif Raza, jaldi bhej dein", "spans": [[13, 37, "iban"], [43, 54, "person"]]}
+{"id": "tune-roman-9-1", "language": "roman", "text": "meri paidaish 15-07-1988 ki hai aur cnic 06691-2925361-0", "spans": [[14, 24, "dob"], [41, 56, "cnic"]]}
+{"id": "tune-roman-9-2", "language": "roman", "text": "meri paidaish 24 May 1962 ki hai aur cnic 0260229700482", "spans": [[14, 25, "dob"], [42, 55, "cnic"]]}
+{"id": "tune-roman-9-3", "language": "roman", "text": "meri paidaish 21-09-1980 ki hai aur cnic 08384-8815188-6", "spans": [[14, 24, "dob"], [41, 56, "cnic"]]}
+{"id": "tune-roman-9-4", "language": "roman", "text": "meri paidaish 25/10/1961 ki hai aur cnic 09189-3165645-4", "spans": [[14, 24, "dob"], [41, 56, "cnic"]]}
+{"id": "tune-roman-9-5", "language": "roman", "text": "meri paidaish 11/6/1965 ki hai aur cnic 08895 6446162 3", "spans": [[14, 23, "dob"], [40, 55, "cnic"]]}
+{"id": "tune-roman-9-6", "language": "roman", "text": "meri paidaish 16/2/1950 ki hai aur cnic 0827622820461", "spans": [[14, 23, "dob"], [40, 53, "cnic"]]}
+{"id": "tune-roman-10-1", "language": "roman", "text": "parcel House 379, Street 28, Gulberg III, Lahore pe bhej dein, wahan Ahmed receive kar lega", "spans": [[7, 48, "address"], [69, 74, "person"]]}
+{"id": "tune-roman-10-2", "language": "roman", "text": "parcel H# 313, St 25, Gulberg III, Lahore pe bhej dein, wahan Usman receive kar lega", "spans": [[7, 41, "address"], [62, 67, "person"]]}
+{"id": "tune-roman-10-3", "language": "roman", "text": "parcel House 310, Street 51, Saddar, Rawalpindi pe bhej dein, wahan usman receive kar lega", "spans": [[7, 47, "address"], [68, 73, "person"]]}
+{"id": "tune-roman-10-4", "language": "roman", "text": "parcel house 197, street 59, saddar, rawalpindi pe bhej dein, wahan ayesha receive kar lega", "spans": [[7, 47, "address"], [68, 74, "person"]]}
+{"id": "tune-roman-10-5", "language": "roman", "text": "parcel H# 394, St 45, F-8/3, Islamabad pe bhej dein, wahan ahmed receive kar lega", "spans": [[7, 38, "address"], [59, 64, "person"]]}
+{"id": "tune-roman-10-6", "language": "roman", "text": "parcel house 269, street 3, f-8/3, islamabad pe bhej dein, wahan ayesha receive kar lega", "spans": [[7, 44, "address"], [65, 71, "person"]]}
+{"id": "tune-roman-11-1", "language": "roman", "text": "kal 3 baje milte hain, 1500 rupay le aana", "spans": []}
+{"id": "tune-roman-12-1", "language": "roman", "text": "bijli ka bill 12450 aaya hai is mahine, last date 15-01-2027 hai", "spans": []}
+{"id": "tune-roman-13-1", "language": "roman", "text": "card number 4000056655665556 hai lekin abhi block hai, Maryam se baat karo", "spans": [[12, 28, "card"], [55, 61, "person"]]}
+{"id": "tune-roman-13-2", "language": "roman", "text": "card number 5555 5555 5555 4444 hai lekin abhi block hai, hamza se baat karo", "spans": [[12, 31, "card"], [58, 63, "person"]]}
+{"id": "tune-roman-13-3", "language": "roman", "text": "card number 5105 1051 0510 5100 hai lekin abhi block hai, imran se baat karo", "spans": [[12, 31, "card"], [58, 63, "person"]]}
+{"id": "tune-roman-13-4", "language": "roman", "text": "card number 5555 5555 5555 4444 hai lekin abhi block hai, kashif se baat karo", "spans": [[12, 31, "card"], [58, 64, "person"]]}
+{"id": "tune-roman-13-5", "language": "roman", "text": "card number 4242 4242 4242 4242 hai lekin abhi block hai, nadia se baat karo", "spans": [[12, 31, "card"], [58, 63, "person"]]}
+{"id": "tune-roman-13-6", "language": "roman", "text": "card number 4242424242424242 hai lekin abhi block hai, Sana se baat karo", "spans": [[12, 28, "card"], [55, 59, "person"]]}
+{"id": "tune-roman-14-1", "language": "roman", "text": "email kar dein sanaraza@example.com pe, zainab siddiqui ke naam se", "spans": [[15, 35, "email"], [40, 55, "person"]]}
+{"id": "tune-roman-14-2", "language": "roman", "text": "email kar dein sana_khan@example.com pe, usman butt ke naam se", "spans": [[15, 36, "email"], [41, 51, "person"]]}
+{"id": "tune-roman-14-3", "language": "roman", "text": "email kar dein ahmed.raza@example.com pe, Ahmed Qureshi ke naam se", "spans": [[15, 37, "email"], [42, 55, "person"]]}
+{"id": "tune-roman-14-4", "language": "roman", "text": "email kar dein imran_qureshi@example.com pe, fatima hussain ke naam se", "spans": [[15, 40, "email"], [45, 59, "person"]]}
+{"id": "tune-roman-14-5", "language": "roman", "text": "email kar dein ayesha_malik@example.com pe, Kashif Hussain ke naam se", "spans": [[15, 39, "email"], [44, 58, "person"]]}
+{"id": "tune-roman-14-6", "language": "roman", "text": "email kar dein imranbutt@example.com pe, Zainab Malik ke naam se", "spans": [[15, 36, "email"], [41, 53, "person"]]}
+{"id": "tune-ur-1-1", "language": "ur", "text": "میرا نام عائشہ اعوان ہے اور میرا شناختی کارڈ نمبر 0971001731569 ہے۔", "spans": [[9, 20, "person"], [50, 63, "cnic"]]}
+{"id": "tune-ur-1-2", "language": "ur", "text": "میرا نام زینب صدیقی ہے اور میرا شناختی کارڈ نمبر ۰۲۲۴۹-۵۸۵۶۸۰۸-۰ ہے۔", "spans": [[9, 19, "person"], [49, 64, "cnic"]]}
+{"id": "tune-ur-1-3", "language": "ur", "text": "میرا نام بلال صدیقی ہے اور میرا شناختی کارڈ نمبر 02711-9290664-0 ہے۔", "spans": [[9, 19, "person"], [49, 64, "cnic"]]}
+{"id": "tune-ur-1-4", "language": "ur", "text": "میرا نام عمران رضا ہے اور میرا شناختی کارڈ نمبر 09751 4808449 3 ہے۔", "spans": [[9, 18, "person"], [48, 63, "cnic"]]}
+{"id": "tune-ur-1-5", "language": "ur", "text": "میرا نام فاطمہ حسین ہے اور میرا شناختی کارڈ نمبر ۰۷۹۷۲ ۳۲۹۶۹۱۱ ۱ ہے۔", "spans": [[9, 19, "person"], [49, 64, "cnic"]]}
+{"id": "tune-ur-1-6", "language": "ur", "text": "میرا نام فاطمہ اعوان ہے اور میرا شناختی کارڈ نمبر ۰۷۴۷۲۸۷۴۴۰۲۴۵ ہے۔", "spans": [[9, 20, "person"], [50, 63, "cnic"]]}
+{"id": "tune-ur-2-1", "language": "ur", "text": "احمد بٹ کا فون نمبر 00923688459626 ہے، ان سے رابطہ کریں۔", "spans": [[0, 7, "person"], [20, 34, "phone"]]}
+{"id": "tune-ur-2-2", "language": "ur", "text": "احمد قریشی کا فون نمبر 0092396-1646037 ہے، ان سے رابطہ کریں۔", "spans": [[0, 10, "person"], [23, 38, "phone"]]}
+{"id": "tune-ur-2-3", "language": "ur", "text": "بلال خان کا فون نمبر ۰۴۲ ۰۹۱۹۴۱۲۹ ہے، ان سے رابطہ کریں۔", "spans": [[0, 8, "person"], [21, 33, "phone"]]}
+{"id": "tune-ur-2-4", "language": "ur", "text": "عمران بٹ کا فون نمبر 042-00447167 ہے، ان سے رابطہ کریں۔", "spans": [[0, 8, "person"], [21, 33, "phone"]]}
+{"id": "tune-ur-2-5", "language": "ur", "text": "احمد بٹ کا فون نمبر ۰۳۹۴۹۰۴۹۲۶۳ ہے، ان سے رابطہ کریں۔", "spans": [[0, 7, "person"], [20, 31, "phone"]]}
+{"id": "tune-ur-2-6", "language": "ur", "text": "نادیہ ملک کا فون نمبر 0365-0739845 ہے، ان سے رابطہ کریں۔", "spans": [[0, 9, "person"], [22, 34, "phone"]]}
+{"id": "tune-ur-3-1", "language": "ur", "text": "براہ کرم رقم اکاؤنٹ نمبر ۶۳۸۷۷۶۴۶۱۵۹۶۸۶ میں بھیج دیں، نام مریم بٹ۔", "spans": [[25, 39, "account"], [58, 65, "person"]]}
+{"id": "tune-ur-3-2", "language": "ur", "text": "براہ کرم رقم اکاؤنٹ نمبر ۶۴۵۹۲۸۳۶۸۷۹ میں بھیج دیں، نام ثنا بٹ۔", "spans": [[25, 36, "account"], [55, 61, "person"]]}
+{"id": "tune-ur-3-3", "language": "ur", "text": "براہ کرم رقم اکاؤنٹ نمبر ۶۴۰۷۹۰۶۷۶۲۵ میں بھیج دیں، نام حمزہ صدیقی۔", "spans": [[25, 36, "account"], [55, 65, "person"]]}
+{"id": "tune-ur-3-4", "language": "ur", "text": "براہ کرم رقم اکاؤنٹ نمبر ۷۳۴۰-۳۰۳۸-۵۱۷۰۷۵-۲۴-۱ میں بھیج دیں، نام زینب صدیقی۔", "spans": [[25, 46, "account"], [65, 75, "person"]]}
+{"id": "tune-ur-3-5", "language": "ur", "text": "براہ کرم رقم اکاؤنٹ نمبر ۳۶۰۰-۸۵۷۶-۶۹۵۳۸۳-۴۴-۱ میں بھیج دیں، نام زینب اعوان۔", "spans": [[25, 46, "account"], [65, 75, "person"]]}
+{"id": "tune-ur-3-6", "language": "ur", "text": "براہ کرم رقم اکاؤنٹ نمبر 3015-7777-123619-01-1 میں بھیج دیں، نام زینب خان۔", "spans": [[25, 46, "account"], [65, 73, "person"]]}
+{"id": "tune-ur-4-1", "language": "ur", "text": "درخواست گزار احمد ملک، تاریخ پیدائش 28-05-1973، پتہ: مکان نمبر 47، گلی نمبر 28، گلبرگ، لاہور", "spans": [[13, 21, "person"], [36, 46, "dob"], [53, 92, "address"]]}
+{"id": "tune-ur-4-2", "language": "ur", "text": "درخواست گزار عمران خان، تاریخ پیدائش 20/3/1964، پتہ: مکان نمبر 128، گلی نمبر 7، صدر، راولپنڈی", "spans": [[13, 22, "person"], [37, 46, "dob"], [53, 93, "address"]]}
+{"id": "tune-ur-4-3", "language": "ur", "text": "درخواست گزار عثمان بٹ، تاریخ پیدائش ۱۶/۲/۱۹۷۹، پتہ: مکان نمبر 185، گلی نمبر 19، ایف ایٹ، اسلام آباد", "spans": [[13, 21, "person"], [36, 45, "dob"], [52, 99, "address"]]}
+{"id": "tune-ur-4-4", "language": "ur", "text": "درخواست گزار احمد بٹ، تاریخ پیدائش ۱/۷/۱۹۹۴، پتہ: مکان نمبر ۱۹، گلی نمبر ۲۸، ایف ایٹ، اسلام آباد", "spans": [[13, 20, "person"], [35, 43, "dob"], [50, 96, "address"]]}
+{"id": "tune-ur-4-5", "language": "ur", "text": "درخواست گزار حمزہ قریشی، تاریخ پیدائش 22-01-1951، پتہ: مکان نمبر ۳۱۳، گلی نمبر ۲، ایف ایٹ، اسلام آباد", "spans": [[13, 23, "person"], [38, 48, "dob"], [55, 101, "address"]]}
+{"id": "tune-ur-4-6", "language": "ur", "text": "درخواست گزار عمران بٹ، تاریخ پیدائش 6/4/2002، پتہ: مکان نمبر 315، گلی نمبر 35، صدر، راولپنڈی", "spans": [[13, 21, "person"], [36, 44, "dob"], [51, 92, "address"]]}
+{"id": "tune-ur-5-1", "language": "ur", "text": "مریم نے کہا کہ وہ کل عمران کے ساتھ لاہور آئے گا۔", "spans": [[0, 4, "person"], [21, 26, "person"]]}
+{"id": "tune-ur-5-2", "language": "ur", "text": "حمزہ نے کہا کہ وہ کل نادیہ کے ساتھ لاہور آئے گا۔", "spans": [[0, 4, "person"], [21, 26, "person"]]}
+{"id": "tune-ur-5-3", "language": "ur", "text": "زینب نے کہا کہ وہ کل نادیہ کے ساتھ لاہور آئے گا۔", "spans": [[0, 4, "person"], [21, 26, "person"]]}
+{"id": "tune-ur-5-4", "language": "ur", "text": "عمران نے کہا کہ وہ کل نادیہ کے ساتھ لاہور آئے گا۔", "spans": [[0, 5, "person"], [22, 27, "person"]]}
+{"id": "tune-ur-5-5", "language": "ur", "text": "عائشہ نے کہا کہ وہ کل حمزہ کے ساتھ لاہور آئے گا۔", "spans": [[0, 5, "person"], [22, 26, "person"]]}
+{"id": "tune-ur-5-6", "language": "ur", "text": "ثنا نے کہا کہ وہ کل نادیہ کے ساتھ لاہور آئے گا۔", "spans": [[0, 3, "person"], [20, 25, "person"]]}
+{"id": "tune-ur-6-1", "language": "ur", "text": "آپ کا پارسل مکان نمبر 388، گلی نمبر 57، گلبرگ، لاہور پر پہنچا دیا گیا ہے۔ شکریہ", "spans": [[12, 52, "address"]]}
+{"id": "tune-ur-6-2", "language": "ur", "text": "آپ کا پارسل مکان نمبر ۲۲۲، گلی نمبر ۵۵، گلبرگ، لاہور پر پہنچا دیا گیا ہے۔ شکریہ", "spans": [[12, 52, "address"]]}
+{"id": "tune-ur-6-3", "language": "ur", "text": "آپ کا پارسل مکان نمبر 204، گلی نمبر 1، ایف ایٹ، اسلام آباد پر پہنچا دیا گیا ہے۔ شکریہ", "spans": [[12, 58, "address"]]}
+{"id": "tune-ur-6-4", "language": "ur", "text": "آپ کا پارسل مکان نمبر ۳۰، گلی نمبر ۳۸، صدر، راولپنڈی پر پہنچا دیا گیا ہے۔ شکریہ", "spans": [[12, 52, "address"]]}
+{"id": "tune-ur-6-5", "language": "ur", "text": "آپ کا پارسل مکان نمبر 213، گلی نمبر 22، ایف ایٹ، اسلام آباد پر پہنچا دیا گیا ہے۔ شکریہ", "spans": [[12, 59, "address"]]}
+{"id": "tune-ur-6-6", "language": "ur", "text": "آپ کا پارسل مکان نمبر 135، گلی نمبر 31، صدر، راولپنڈی پر پہنچا دیا گیا ہے۔ شکریہ", "spans": [[12, 53, "address"]]}
+{"id": "tune-ur-7-1", "language": "ur", "text": "آئی بی اے این PK74ZZZZ3650695679533662 پر پانچ ہزار روپے بھیج دیں۔", "spans": [[14, 38, "iban"]]}
+{"id": "tune-ur-7-2", "language": "ur", "text": "آئی بی اے این PK57ZZZZ9213782311665831 پر پانچ ہزار روپے بھیج دیں۔", "spans": [[14, 38, "iban"]]}
+{"id": "tune-ur-7-3", "language": "ur", "text": "آئی بی اے این PK35 ZZZZ 0688 0440 1406 4990 پر پانچ ہزار روپے بھیج دیں۔", "spans": [[14, 43, "iban"]]}
+{"id": "tune-ur-7-4", "language": "ur", "text": "آئی بی اے این PK27ZZZZ6020040563022176 پر پانچ ہزار روپے بھیج دیں۔", "spans": [[14, 38, "iban"]]}
+{"id": "tune-ur-7-5", "language": "ur", "text": "آئی بی اے این PK50ZZZZ1251508592562453 پر پانچ ہزار روپے بھیج دیں۔", "spans": [[14, 38, "iban"]]}
+{"id": "tune-ur-7-6", "language": "ur", "text": "آئی بی اے این PK85ZZZZ3762332032446707 پر پانچ ہزار روپے بھیج دیں۔", "spans": [[14, 38, "iban"]]}
+{"id": "tune-ur-8-1", "language": "ur", "text": "میری ای میل nadia.awan@example.com ہے اور موبائل 03833188680۔", "spans": [[12, 34, "email"], [49, 60, "phone"]]}
+{"id": "tune-ur-8-2", "language": "ur", "text": "میری ای میل ahmed.raza@example.com ہے اور موبائل ۰۳۸۴ ۶۹۶۸۶۹۱۔", "spans": [[12, 34, "email"], [49, 61, "phone"]]}
+{"id": "tune-ur-8-3", "language": "ur", "text": "میری ای میل ayesha_malik@example.com ہے اور موبائل +923999597457۔", "spans": [[12, 36, "email"], [51, 64, "phone"]]}
+{"id": "tune-ur-8-4", "language": "ur", "text": "میری ای میل nadia_awan@example.com ہے اور موبائل +92368 0466186۔", "spans": [[12, 34, "email"], [49, 63, "phone"]]}
+{"id": "tune-ur-8-5", "language": "ur", "text": "میری ای میل bilal_hussain@example.com ہے اور موبائل +92 398 0675965۔", "spans": [[12, 37, "email"], [52, 67, "phone"]]}
+{"id": "tune-ur-8-6", "language": "ur", "text": "میری ای میل hamzasiddiqui@example.com ہے اور موبائل +۹۲ ۳۶۹۱۵۹۰۷۱۰۔", "spans": [[12, 37, "email"], [52, 66, "phone"]]}
+{"id": "tune-ur-9-1", "language": "ur", "text": "پاسپورٹ نمبر ZZ4725702 احمد صدیقی کے نام پر جاری ہوا۔", "spans": [[13, 22, "passport"], [23, 33, "person"]]}
+{"id": "tune-ur-9-2", "language": "ur", "text": "پاسپورٹ نمبر ZZ۷۴۳۱۳۲۶ حمزہ اعوان کے نام پر جاری ہوا۔", "spans": [[13, 22, "passport"], [23, 33, "person"]]}
+{"id": "tune-ur-9-3", "language": "ur", "text": "پاسپورٹ نمبر ZZ0156710 عائشہ رضا کے نام پر جاری ہوا۔", "spans": [[13, 22, "passport"], [23, 32, "person"]]}
+{"id": "tune-ur-9-4", "language": "ur", "text": "پاسپورٹ نمبر ZZ۲۸۷۸۵۳۴ عمران اعوان کے نام پر جاری ہوا۔", "spans": [[13, 22, "passport"], [23, 34, "person"]]}
+{"id": "tune-ur-9-5", "language": "ur", "text": "پاسپورٹ نمبر ZZ5773416 کاشف بٹ کے نام پر جاری ہوا۔", "spans": [[13, 22, "passport"], [23, 30, "person"]]}
+{"id": "tune-ur-9-6", "language": "ur", "text": "پاسپورٹ نمبر ZZ7820793 مریم اعوان کے نام پر جاری ہوا۔", "spans": [[13, 22, "passport"], [23, 33, "person"]]}
+{"id": "tune-ur-10-1", "language": "ur", "text": "بجلی کا بل ۱۲۴۵۰ روپے ہے، آخری تاریخ ۱۵-۰۱-۲۰۲۷ ہے۔", "spans": []}
+{"id": "tune-ur-11-1", "language": "ur", "text": "اجلاس منگل کو ساڑھے تین بجے کمرہ نمبر ۲۰۴ میں ہوگا۔", "spans": []}
+{"id": "tune-ur-12-1", "language": "ur", "text": "جناب عائشہ رضا صاحب، آپ کی درخواست نمبر ۲۰۲۶۰۰۴۵ منظور ہو گئی ہے۔", "spans": [[5, 14, "person"]]}
+{"id": "tune-ur-12-2", "language": "ur", "text": "جناب ثنا اعوان صاحب، آپ کی درخواست نمبر ۲۰۲۶۰۰۴۵ منظور ہو گئی ہے۔", "spans": [[5, 14, "person"]]}
+{"id": "tune-ur-12-3", "language": "ur", "text": "جناب عمران بٹ صاحب، آپ کی درخواست نمبر ۲۰۲۶۰۰۴۵ منظور ہو گئی ہے۔", "spans": [[5, 13, "person"]]}
+{"id": "tune-ur-12-4", "language": "ur", "text": "جناب بلال اعوان صاحب، آپ کی درخواست نمبر ۲۰۲۶۰۰۴۵ منظور ہو گئی ہے۔", "spans": [[5, 15, "person"]]}
+{"id": "tune-ur-12-5", "language": "ur", "text": "جناب نادیہ ملک صاحب، آپ کی درخواست نمبر ۲۰۲۶۰۰۴۵ منظور ہو گئی ہے۔", "spans": [[5, 14, "person"]]}
+{"id": "tune-ur-12-6", "language": "ur", "text": "جناب نادیہ اعوان صاحب، آپ کی درخواست نمبر ۲۰۲۶۰۰۴۵ منظور ہو گئی ہے۔", "spans": [[5, 16, "person"]]}
+{"id": "tune-ur-13-1", "language": "ur", "text": "ڈاکٹر احمد ملک سے وقت لینے کے لیے ۰۰۹۲۳۹۳-۲۵۷۲۱۷۱ پر فون کریں۔", "spans": [[6, 14, "person"], [34, 49, "phone"]]}
+{"id": "tune-ur-13-2", "language": "ur", "text": "ڈاکٹر نادیہ اعوان سے وقت لینے کے لیے +923977800350 پر فون کریں۔", "spans": [[6, 17, "person"], [37, 50, "phone"]]}
+{"id": "tune-ur-13-3", "language": "ur", "text": "ڈاکٹر عائشہ اعوان سے وقت لینے کے لیے +۹۲۳۹۴۴۰۰۵۴۷۲ پر فون کریں۔", "spans": [[6, 17, "person"], [37, 50, "phone"]]}
+{"id": "tune-ur-13-4", "language": "ur", "text": "ڈاکٹر فاطمہ خان سے وقت لینے کے لیے ۰۰۹۲۳۶۶۶۷۰۴۵۹۰ پر فون کریں۔", "spans": [[6, 15, "person"], [35, 49, "phone"]]}
+{"id": "tune-ur-13-5", "language": "ur", "text": "ڈاکٹر فاطمہ ملک سے وقت لینے کے لیے 042 03739069 پر فون کریں۔", "spans": [[6, 15, "person"], [35, 47, "phone"]]}
+{"id": "tune-ur-13-6", "language": "ur", "text": "ڈاکٹر ثنا اعوان سے وقت لینے کے لیے ۰۳۸۷-۷۲۷۰۸۲۷ پر فون کریں۔", "spans": [[6, 15, "person"], [35, 47, "phone"]]}
+{"id": "tune-ur-14-1", "language": "ur", "text": "میرا کارڈ 5555 5555 5555 4444 بند کر دیں، کاشف صدیقی۔", "spans": [[10, 29, "card"], [42, 52, "person"]]}
+{"id": "tune-ur-14-2", "language": "ur", "text": "میرا کارڈ 4242 4242 4242 4242 بند کر دیں، مریم حسین۔", "spans": [[10, 29, "card"], [42, 51, "person"]]}
+{"id": "tune-ur-14-3", "language": "ur", "text": "میرا کارڈ 4000056655665556 بند کر دیں، کاشف اعوان۔", "spans": [[10, 26, "card"], [39, 49, "person"]]}
+{"id": "tune-ur-14-4", "language": "ur", "text": "میرا کارڈ ۴۲۴۲ ۴۲۴۲ ۴۲۴۲ ۴۲۴۲ بند کر دیں، مریم بٹ۔", "spans": [[10, 29, "card"], [42, 49, "person"]]}
+{"id": "tune-ur-14-5", "language": "ur", "text": "میرا کارڈ 5555555555554444 بند کر دیں، احمد اعوان۔", "spans": [[10, 26, "card"], [39, 49, "person"]]}
+{"id": "tune-ur-14-6", "language": "ur", "text": "میرا کارڈ 4242 4242 4242 4242 بند کر دیں، ثنا رضا۔", "spans": [[10, 29, "card"], [42, 49, "person"]]}

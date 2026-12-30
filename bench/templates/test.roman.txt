@@ -1,0 +1,14 @@
+salam, {person} baat kar raha hoon, apna id card no {cnic} bhej raha hoon verification ke liye
+{first} se kaho mujhe {phone} pe miss call de de
+yaar {first} ne abhi tak paise wapis nahi kiye, 8000 lene hain us se
+ye mera naya number hai {phone}, save kar lo - {first}
+khata number {account} hai aur naam {person}, bank meezan
+ghar ka pata likh lo: {address}
+{first} khala ki tabiyat theek nahi, {first2} unko hospital le gaya hai
+bhai IBAN bhejo, mera wala ye hai {iban}
+form pe naam {person} likhna aur date of birth {dob}
+application {email} pe send ki thi 3 din pehle, koi jawab nahi aaya
+darzi {first} ka number do, {phone} band ja raha hai
+match 7 baje hai, score 185/6 tha pichli dafa
+gari ka number LEA 1234 hai, 45 lakh mang raha hai
+atm card {card} kho gaya hai, {person} ke naam pe tha
