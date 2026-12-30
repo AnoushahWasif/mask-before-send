@@ -7,10 +7,17 @@ from dataclasses import dataclass, field
 from presidio_analyzer import EntityRecognizer, RecognizerResult
 
 from . import labels as label
+from .general import CardRecognizer, EmailRecognizer
 from .pakistan import CnicRecognizer, IbanRecognizer, PhoneRecognizer
 
 THRESHOLD = 0.5
-RECOGNIZERS = (CnicRecognizer(), IbanRecognizer(), PhoneRecognizer())
+RECOGNIZERS = (
+    CnicRecognizer(),
+    IbanRecognizer(),
+    PhoneRecognizer(),
+    CardRecognizer(),
+    EmailRecognizer(),
+)
 
 
 @dataclass(frozen=True)
