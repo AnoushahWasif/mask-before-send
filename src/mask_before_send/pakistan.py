@@ -76,3 +76,82 @@ class CnicRecognizer(_PakistanRecognizer):
             if start not in exact and self._CONTEXT.search(text[max(0, start - 25) : start]):
                 found.append((start, end, MISTYPED))
         return found
+
+
+class IbanRecognizer(_PakistanRecognizer):
+    """Pakistani IBANs, including ones whose check digits or length are wrong.
+
+    Presidio's own rule drops those, but a mistyped IBAN still shows the account number.
+    """
+
+    ENTITY = "PK_IBAN"
+
+    _START = r"(?<![0-9A-Za-z])PK[ -]?\d[ -]?\d[ -]?[A-Z](?:[ -]?[A-Z]){3}"
+    _EXACT = re.compile(rf"{_START}(?:[ -]?[0-9A-Z]){{16}}(?![0-9A-Za-z])", re.IGNORECASE)
+    _MISTYPED = re.compile(rf"{_START}(?:[ -]?\d){{8,24}}", re.IGNORECASE)
+
+    def find(self, text: str) -> list[tuple[int, int, float]]:
+        found = [(*m.span(), 1.0) for m in self._EXACT.finditer(text) if _iban_checks_out(m[0])]
+        exact = {start for start, _, _ in found}
+        found += [
+            (*m.span(), LIKELY) for m in self._MISTYPED.finditer(text) if m.start() not in exact
+        ]
+        return found
+
+
+def _iban_checks_out(iban: str) -> bool:
+    compact = re.sub("[ -]", "", iban).upper()
+    return int("".join(str(int(c, 36)) for c in compact[4:] + compact[:4])) % 97 == 1
+
+
+class PhoneRecognizer(_PakistanRecognizer):
+    """Pakistani mobile and landline numbers."""
+
+    ENTITY = "PK_PHONE"
+
+    _GAP = r"[ \t().-]{0,3}"
+    _ABROAD = rf"(?:\+|00){_GAP}92{_GAP}(?:0{_GAP})?"
+    _EDGE = r"(?<![\d+])"
+    _MOBILE = re.compile(
+        rf"{_EDGE}\(?(?:(?P<prefix>{_ABROAD}|92{_GAP}|0{_GAP}))?3\d\d(?:{_GAP}\d){{7}}(?!\d)(?!-\d)"
+    )
+    _LANDLINE = re.compile(
+        rf"{_EDGE}\(?(?P<prefix>{_ABROAD}|0)(?P<area>[24-9]\d{{1,3}})(?P<gap>{_GAP})"
+        rf"\d(?:[ -]?\d){{5,7}}(?!\d)(?!-\d)"
+    )
+    _CONTEXT = _words(
+        "phone",
+        "ph",
+        "mobile",
+        "mob",
+        "cell",
+        "tel(?:ephone)?",
+        "landline",
+        "call",
+        "contact",
+        "whats ?app",
+        "ra?abta",
+        "فون",
+        "موبائل",
+        "رابطہ",
+        "واٹس ایپ",
+    )
+
+    def find(self, text: str) -> list[tuple[int, int, float]]:
+        found = []
+        for match in self._MOBILE.finditer(text):
+            start, end = match.span()
+            certain = match["prefix"] or _word_nearby(self._CONTEXT, text, start, end)
+            found.append((start, end, LIKELY if certain else UNLIKELY))
+        for match in self._LANDLINE.finditer(text):
+            start, end = match.span()
+            digits = sum(c.isdigit() for c in text[match.start("area") : end])
+            if digits not in (9, 10):
+                continue
+            certain = (
+                match["prefix"] != "0"
+                or match["gap"]
+                or _word_nearby(self._CONTEXT, text, start, end)
+            )
+            found.append((start, end, LIKELY if certain else UNLIKELY))
+        return found
