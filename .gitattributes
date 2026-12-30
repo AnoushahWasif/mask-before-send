@@ -1,1 +1,2 @@
 * text=auto eol=lf
+bench/data/*.jsonl -text

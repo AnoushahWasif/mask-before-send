@@ -1,0 +1,222 @@
+{"id": "test-en-1-1", "language": "en", "text": "Assalam o Alaikum, Hina Abbasi here. I lost my ID card, the number was 08066-3128231-5. What should I do?", "spans": [[19, 30, "person"], [71, 86, "cnic"]]}
+{"id": "test-en-1-2", "language": "en", "text": "Assalam o Alaikum, Noman Sheikh here. I lost my ID card, the number was 06921 4166205 5. What should I do?", "spans": [[19, 31, "person"], [72, 87, "cnic"]]}
+{"id": "test-en-1-3", "language": "en", "text": "Assalam o Alaikum, Mehwish Sheikh here. I lost my ID card, the number was 0465057749957. What should I do?", "spans": [[19, 33, "person"], [74, 87, "cnic"]]}
+{"id": "test-en-1-4", "language": "en", "text": "Assalam o Alaikum, Samina Durrani here. I lost my ID card, the number was 0271922632173. What should I do?", "spans": [[19, 33, "person"], [74, 87, "cnic"]]}
+{"id": "test-en-1-5", "language": "en", "text": "Assalam o Alaikum, Tariq Abbasi here. I lost my ID card, the number was 0451454730438. What should I do?", "spans": [[19, 31, "person"], [72, 85, "cnic"]]}
+{"id": "test-en-1-6", "language": "en", "text": "Assalam o Alaikum, Shahid Baloch here. I lost my ID card, the number was 0721490523797. What should I do?", "spans": [[19, 32, "person"], [73, 86, "cnic"]]}
+{"id": "test-en-2-1", "language": "en", "text": "Rs. 12,300 received from Tariq Sheikh in your account 49499246417463 on 02-JAN-27. Avl Bal Rs. 45,210.55", "spans": [[25, 37, "person"], [54, 68, "account"]]}
+{"id": "test-en-2-2", "language": "en", "text": "Rs. 12,300 received from Shahid Gillani in your account 04141724138133 on 02-JAN-27. Avl Bal Rs. 45,210.55", "spans": [[25, 39, "person"], [56, 70, "account"]]}
+{"id": "test-en-2-3", "language": "en", "text": "Rs. 12,300 received from Hina Farooqi in your account 03004435820 on 02-JAN-27. Avl Bal Rs. 45,210.55", "spans": [[25, 37, "person"], [54, 65, "account"]]}
+{"id": "test-en-2-4", "language": "en", "text": "Rs. 12,300 received from Noman Gillani in your account 1316-9077-738583-80-1 on 02-JAN-27. Avl Bal Rs. 45,210.55", "spans": [[25, 38, "person"], [55, 76, "account"]]}
+{"id": "test-en-2-5", "language": "en", "text": "Rs. 12,300 received from Junaid Baloch in your account 6916-7678-629637-58-1 on 02-JAN-27. Avl Bal Rs. 45,210.55", "spans": [[25, 38, "person"], [55, 76, "account"]]}
+{"id": "test-en-2-6", "language": "en", "text": "Rs. 12,300 received from Iqra Chaudhry in your account 54360603961297 on 02-JAN-27. Avl Bal Rs. 45,210.55", "spans": [[25, 38, "person"], [55, 69, "account"]]}
+{"id": "test-en-3-1", "language": "en", "text": "To whom it may concern: this is to certify that Waqas Farooqi, holder of CNIC 09769-7696794-2, worked here from March 2021 to June 2025.", "spans": [[48, 61, "person"], [78, 93, "cnic"]]}
+{"id": "test-en-3-2", "language": "en", "text": "To whom it may concern: this is to certify that Faisal Chaudhry, holder of CNIC 02309-9287312-4, worked here from March 2021 to June 2025.", "spans": [[48, 63, "person"], [80, 95, "cnic"]]}
+{"id": "test-en-3-3", "language": "en", "text": "To whom it may concern: this is to certify that Mehwish Mirza, holder of CNIC 07505-6391541-7, worked here from March 2021 to June 2025.", "spans": [[48, 61, "person"], [78, 93, "cnic"]]}
+{"id": "test-en-3-4", "language": "en", "text": "To whom it may concern: this is to certify that Faisal Baloch, holder of CNIC 02651-6160884-4, worked here from March 2021 to June 2025.", "spans": [[48, 61, "person"], [78, 93, "cnic"]]}
+{"id": "test-en-3-5", "language": "en", "text": "To whom it may concern: this is to certify that Junaid Mirza, holder of CNIC 06744-2871714-3, worked here from March 2021 to June 2025.", "spans": [[48, 60, "person"], [77, 92, "cnic"]]}
+{"id": "test-en-3-6", "language": "en", "text": "To whom it may concern: this is to certify that Junaid Abbasi, holder of CNIC 0435219679202, worked here from March 2021 to June 2025.", "spans": [[48, 61, "person"], [78, 91, "cnic"]]}
+{"id": "test-en-4-1", "language": "en", "text": "Ship to:\nNoman Baloch\nH# 162, St 50, G-11/2, Islamabad\nPhone 0092368 8605621", "spans": [[9, 21, "person"], [22, 54, "address"], [61, 76, "phone"]]}
+{"id": "test-en-4-2", "language": "en", "text": "Ship to:\nShahid Baloch\nHouse 111, Street 56, G-11/2, Islamabad\nPhone +92 385 6114795", "spans": [[9, 22, "person"], [23, 62, "address"], [69, 84, "phone"]]}
+{"id": "test-en-4-3", "language": "en", "text": "Ship to:\nMehwish Mirza\nH# 130, St 37, G-11/2, Islamabad\nPhone 03863138288", "spans": [[9, 22, "person"], [23, 55, "address"], [62, 73, "phone"]]}
+{"id": "test-en-4-4", "language": "en", "text": "Ship to:\nTariq Sheikh\nHouse 151, Street 49, Cantt, Multan\nPhone 0383-2481072", "spans": [[9, 21, "person"], [22, 57, "address"], [64, 76, "phone"]]}
+{"id": "test-en-4-5", "language": "en", "text": "Ship to:\nJunaid Sheikh\nHouse 168, Street 46, G-11/2, Islamabad\nPhone +923862827047", "spans": [[9, 22, "person"], [23, 62, "address"], [69, 82, "phone"]]}
+{"id": "test-en-4-6", "language": "en", "text": "Ship to:\nMehwish Sheikh\nHouse 1, Street 15, G-11/2, Islamabad\nPhone 0391-0601158", "spans": [[9, 23, "person"], [24, 61, "address"], [68, 80, "phone"]]}
+{"id": "test-en-5-1", "language": "en", "text": "Hi Shahid, did you get my message? I tried +92 366 6603613 twice but nobody picked up.", "spans": [[3, 9, "person"], [43, 58, "phone"]]}
+{"id": "test-en-5-2", "language": "en", "text": "Hi Shahid, did you get my message? I tried 0368 8694713 twice but nobody picked up.", "spans": [[3, 9, "person"], [43, 55, "phone"]]}
+{"id": "test-en-5-3", "language": "en", "text": "Hi Junaid, did you get my message? I tried 0381 4475329 twice but nobody picked up.", "spans": [[3, 9, "person"], [43, 55, "phone"]]}
+{"id": "test-en-5-4", "language": "en", "text": "Hi Junaid, did you get my message? I tried 03880227030 twice but nobody picked up.", "spans": [[3, 9, "person"], [43, 54, "phone"]]}
+{"id": "test-en-5-5", "language": "en", "text": "Hi Noman, did you get my message? I tried 00923838519266 twice but nobody picked up.", "spans": [[3, 8, "person"], [42, 56, "phone"]]}
+{"id": "test-en-5-6", "language": "en", "text": "Hi Samina, did you get my message? I tried 042-01652108 twice but nobody picked up.", "spans": [[3, 9, "person"], [43, 55, "phone"]]}
+{"id": "test-en-6-1", "language": "en", "text": "Guest list: Iqra Durrani, Iqra Mirza, Rabia Baloch. Dinner is at 8, table for 12.", "spans": [[12, 24, "person"], [26, 36, "person"], [38, 50, "person"]]}
+{"id": "test-en-6-2", "language": "en", "text": "Guest list: Iqra Baloch, Shahid Gillani, Iqra Abbasi. Dinner is at 8, table for 12.", "spans": [[12, 23, "person"], [25, 39, "person"], [41, 52, "person"]]}
+{"id": "test-en-6-3", "language": "en", "text": "Guest list: Samina Mirza, Samina Baloch, Bushra Baloch. Dinner is at 8, table for 12.", "spans": [[12, 24, "person"], [26, 39, "person"], [41, 54, "person"]]}
+{"id": "test-en-6-4", "language": "en", "text": "Guest list: Mehwish Gillani, Samina Chaudhry, Tariq Chaudhry. Dinner is at 8, table for 12.", "spans": [[12, 27, "person"], [29, 44, "person"], [46, 60, "person"]]}
+{"id": "test-en-6-5", "language": "en", "text": "Guest list: Tariq Chaudhry, Hina Baloch, Rabia Durrani. Dinner is at 8, table for 12.", "spans": [[12, 26, "person"], [28, 39, "person"], [41, 54, "person"]]}
+{"id": "test-en-6-6", "language": "en", "text": "Guest list: Noman Mirza, Bushra Farooqi, Waqas Baloch. Dinner is at 8, table for 12.", "spans": [[12, 23, "person"], [25, 39, "person"], [41, 53, "person"]]}
+{"id": "test-en-7-1", "language": "en", "text": "Beneficiary Iqra Abbasi, IBAN PK30 ZZZZ 3326 4775 1111 9021, amount PKR 75,000, purpose: school fees.", "spans": [[12, 23, "person"], [30, 59, "iban"]]}
+{"id": "test-en-7-2", "language": "en", "text": "Beneficiary Tariq Durrani, IBAN PK20 ZZZZ 4160 3269 2653 5963, amount PKR 75,000, purpose: school fees.", "spans": [[12, 25, "person"], [32, 61, "iban"]]}
+{"id": "test-en-7-3", "language": "en", "text": "Beneficiary Hina Durrani, IBAN PK34 ZZZZ 3466 8434 9065 6173, amount PKR 75,000, purpose: school fees.", "spans": [[12, 24, "person"], [31, 60, "iban"]]}
+{"id": "test-en-7-4", "language": "en", "text": "Beneficiary Junaid Mirza, IBAN PK58ZZZZ8119947795146316, amount PKR 75,000, purpose: school fees.", "spans": [[12, 24, "person"], [31, 55, "iban"]]}
+{"id": "test-en-7-5", "language": "en", "text": "Beneficiary Samina Mirza, IBAN PK62ZZZZ4975105451788045, amount PKR 75,000, purpose: school fees.", "spans": [[12, 24, "person"], [31, 55, "iban"]]}
+{"id": "test-en-7-6", "language": "en", "text": "Beneficiary Shahid Gillani, IBAN PK92 ZZZZ 5185 1543 5392 5134, amount PKR 75,000, purpose: school fees.", "spans": [[12, 26, "person"], [33, 62, "iban"]]}
+{"id": "test-en-8-1", "language": "en", "text": "Employee record: Mehwish Durrani, DOB 27-12-1991, passport ZZ7931458, joined 01/09/2023.", "spans": [[17, 32, "person"], [38, 48, "dob"], [59, 68, "passport"]]}
+{"id": "test-en-8-2", "language": "en", "text": "Employee record: Noman Baloch, DOB 13/6/1983, passport ZZ0587937, joined 01/09/2023.", "spans": [[17, 29, "person"], [35, 44, "dob"], [55, 64, "passport"]]}
+{"id": "test-en-8-3", "language": "en", "text": "Employee record: Shahid Baloch, DOB 05-03-1991, passport ZZ4065128, joined 01/09/2023.", "spans": [[17, 30, "person"], [36, 46, "dob"], [57, 66, "passport"]]}
+{"id": "test-en-8-4", "language": "en", "text": "Employee record: Iqra Durrani, DOB 7 September 1969, passport ZZ9467222, joined 01/09/2023.", "spans": [[17, 29, "person"], [35, 51, "dob"], [62, 71, "passport"]]}
+{"id": "test-en-8-5", "language": "en", "text": "Employee record: Waqas Sheikh, DOB 5 July 1977, passport ZZ2436394, joined 01/09/2023.", "spans": [[17, 29, "person"], [35, 46, "dob"], [57, 66, "passport"]]}
+{"id": "test-en-8-6", "language": "en", "text": "Employee record: Hina Durrani, DOB 9 August 1950, passport ZZ1865716, joined 01/09/2023.", "spans": [[17, 29, "person"], [35, 48, "dob"], [59, 68, "passport"]]}
+{"id": "test-en-9-1", "language": "en", "text": "Please refund card 4000056655665556. The order was 2026-778120 and the amount Rs 6,999.", "spans": [[19, 35, "card"]]}
+{"id": "test-en-9-2", "language": "en", "text": "Please refund card 4000 0566 5566 5556. The order was 2026-778120 and the amount Rs 6,999.", "spans": [[19, 38, "card"]]}
+{"id": "test-en-9-3", "language": "en", "text": "Please refund card 4000 0566 5566 5556. The order was 2026-778120 and the amount Rs 6,999.", "spans": [[19, 38, "card"]]}
+{"id": "test-en-9-4", "language": "en", "text": "Please refund card 4000 0566 5566 5556. The order was 2026-778120 and the amount Rs 6,999.", "spans": [[19, 38, "card"]]}
+{"id": "test-en-9-5", "language": "en", "text": "Please refund card 4242 4242 4242 4242. The order was 2026-778120 and the amount Rs 6,999.", "spans": [[19, 38, "card"]]}
+{"id": "test-en-9-6", "language": "en", "text": "Please refund card 5555555555554444. The order was 2026-778120 and the amount Rs 6,999.", "spans": [[19, 35, "card"]]}
+{"id": "test-en-10-1", "language": "en", "text": "I spoke to Shahid from the bank. She said to write to saminabaloch@example.com with my account number 80515805885452.", "spans": [[11, 17, "person"], [54, 78, "email"], [102, 116, "account"]]}
+{"id": "test-en-10-2", "language": "en", "text": "I spoke to Shahid from the bank. She said to write to waqas_chaudhry@example.com with my account number 8911-9463-331010-08-1.", "spans": [[11, 17, "person"], [54, 80, "email"], [104, 125, "account"]]}
+{"id": "test-en-10-3", "language": "en", "text": "I spoke to Samina from the bank. She said to write to mehwish_baloch@example.com with my account number 22955471406200.", "spans": [[11, 17, "person"], [54, 80, "email"], [104, 118, "account"]]}
+{"id": "test-en-10-4", "language": "en", "text": "I spoke to Waqas from the bank. She said to write to samina_durrani@example.com with my account number 11930493307260.", "spans": [[11, 16, "person"], [53, 79, "email"], [103, 117, "account"]]}
+{"id": "test-en-10-5", "language": "en", "text": "I spoke to Waqas from the bank. She said to write to shahid.abbasi@example.com with my account number 7889-4205-895853-74-1.", "spans": [[11, 16, "person"], [53, 78, "email"], [102, 123, "account"]]}
+{"id": "test-en-10-6", "language": "en", "text": "I spoke to Samina from the bank. She said to write to samina_gillani@example.com with my account number 3697-9944-246709-06-1.", "spans": [[11, 17, "person"], [54, 80, "email"], [104, 125, "account"]]}
+{"id": "test-en-11-1", "language": "en", "text": "The landlord, Samina Gillani, can be reached on 00923918998950 or at H# 207, St 6, Cantt, Multan.", "spans": [[14, 28, "person"], [48, 62, "phone"], [69, 96, "address"]]}
+{"id": "test-en-11-2", "language": "en", "text": "The landlord, Waqas Chaudhry, can be reached on 0395 9444683 or at H# 120, St 21, Cantt, Multan.", "spans": [[14, 28, "person"], [48, 60, "phone"], [67, 95, "address"]]}
+{"id": "test-en-11-3", "language": "en", "text": "The landlord, Rabia Durrani, can be reached on 0392-9584607 or at H# 278, St 30, Clifton Block 5, Karachi.", "spans": [[14, 27, "person"], [47, 59, "phone"], [66, 105, "address"]]}
+{"id": "test-en-11-4", "language": "en", "text": "The landlord, Shahid Chaudhry, can be reached on +923861682469 or at House 53, Street 55, Clifton Block 5, Karachi.", "spans": [[14, 29, "person"], [49, 62, "phone"], [69, 114, "address"]]}
+{"id": "test-en-11-5", "language": "en", "text": "The landlord, Hina Durrani, can be reached on +92 393-8355046 or at House 308, Street 17, G-11/2, Islamabad.", "spans": [[14, 26, "person"], [46, 61, "phone"], [68, 107, "address"]]}
+{"id": "test-en-11-6", "language": "en", "text": "The landlord, Tariq Durrani, can be reached on 0395 9065896 or at House 97, Street 32, Clifton Block 5, Karachi.", "spans": [[14, 27, "person"], [47, 59, "phone"], [66, 111, "address"]]}
+{"id": "test-en-12-1", "language": "en", "text": "Tax return for Junaid Sheikh, NTN 5067024-1, year 2026, refund 14,200.", "spans": [[15, 28, "person"], [34, 43, "ntn"]]}
+{"id": "test-en-12-2", "language": "en", "text": "Tax return for Tariq Baloch, NTN 6170626-9, year 2026, refund 14,200.", "spans": [[15, 27, "person"], [33, 42, "ntn"]]}
+{"id": "test-en-12-3", "language": "en", "text": "Tax return for Rabia Sheikh, NTN 9883918-9, year 2026, refund 14,200.", "spans": [[15, 27, "person"], [33, 42, "ntn"]]}
+{"id": "test-en-12-4", "language": "en", "text": "Tax return for Shahid Abbasi, NTN 2535733-8, year 2026, refund 14,200.", "spans": [[15, 28, "person"], [34, 43, "ntn"]]}
+{"id": "test-en-12-5", "language": "en", "text": "Tax return for Hina Mirza, NTN 6479054-9, year 2026, refund 14,200.", "spans": [[15, 25, "person"], [31, 40, "ntn"]]}
+{"id": "test-en-12-6", "language": "en", "text": "Tax return for Iqra Abbasi, NTN 0340786-0, year 2026, refund 14,200.", "spans": [[15, 26, "person"], [32, 41, "ntn"]]}
+{"id": "test-en-13-1", "language": "en", "text": "Version 3.11.4 was released on 2026-10-07 and fixes 128 bugs.", "spans": []}
+{"id": "test-en-14-1", "language": "en", "text": "Flight PK 303 leaves Karachi at 19:00. Gate 14, booking code ZX81QP.", "spans": []}
+{"id": "test-roman-1-1", "language": "roman", "text": "salam, faisal baloch baat kar raha hoon, apna id card no 01112-0869300-3 bhej raha hoon verification ke liye", "spans": [[7, 20, "person"], [57, 72, "cnic"]]}
+{"id": "test-roman-1-2", "language": "roman", "text": "salam, Junaid Durrani baat kar raha hoon, apna id card no 08997 4803429 7 bhej raha hoon verification ke liye", "spans": [[7, 21, "person"], [58, 73, "cnic"]]}
+{"id": "test-roman-1-3", "language": "roman", "text": "salam, shahid abbasi baat kar raha hoon, apna id card no 08113 2295361 3 bhej raha hoon verification ke liye", "spans": [[7, 20, "person"], [57, 72, "cnic"]]}
+{"id": "test-roman-1-4", "language": "roman", "text": "salam, bushra farooqi baat kar raha hoon, apna id card no 0112082957466 bhej raha hoon verification ke liye", "spans": [[7, 21, "person"], [58, 71, "cnic"]]}
+{"id": "test-roman-1-5", "language": "roman", "text": "salam, hina chaudhry baat kar raha hoon, apna id card no 05255 1775069 6 bhej raha hoon verification ke liye", "spans": [[7, 20, "person"], [57, 72, "cnic"]]}
+{"id": "test-roman-1-6", "language": "roman", "text": "salam, Iqra Sheikh baat kar raha hoon, apna id card no 0473066253286 bhej raha hoon verification ke liye", "spans": [[7, 18, "person"], [55, 68, "cnic"]]}
+{"id": "test-roman-2-1", "language": "roman", "text": "mehwish se kaho mujhe 0384-6698942 pe miss call de de", "spans": [[0, 7, "person"], [22, 34, "phone"]]}
+{"id": "test-roman-2-2", "language": "roman", "text": "Hina se kaho mujhe +92 394-1674559 pe miss call de de", "spans": [[0, 4, "person"], [19, 34, "phone"]]}
+{"id": "test-roman-2-3", "language": "roman", "text": "Mehwish se kaho mujhe +92 381-9263844 pe miss call de de", "spans": [[0, 7, "person"], [22, 37, "phone"]]}
+{"id": "test-roman-2-4", "language": "roman", "text": "Junaid se kaho mujhe +92363-8688686 pe miss call de de", "spans": [[0, 6, "person"], [21, 35, "phone"]]}
+{"id": "test-roman-2-5", "language": "roman", "text": "Hina se kaho mujhe 042 09311520 pe miss call de de", "spans": [[0, 4, "person"], [19, 31, "phone"]]}
+{"id": "test-roman-2-6", "language": "roman", "text": "Mehwish se kaho mujhe 0361 1439634 pe miss call de de", "spans": [[0, 7, "person"], [22, 34, "phone"]]}
+{"id": "test-roman-3-1", "language": "roman", "text": "yaar Faisal ne abhi tak paise wapis nahi kiye, 8000 lene hain us se", "spans": [[5, 11, "person"]]}
+{"id": "test-roman-3-2", "language": "roman", "text": "yaar samina ne abhi tak paise wapis nahi kiye, 8000 lene hain us se", "spans": [[5, 11, "person"]]}
+{"id": "test-roman-3-3", "language": "roman", "text": "yaar faisal ne abhi tak paise wapis nahi kiye, 8000 lene hain us se", "spans": [[5, 11, "person"]]}
+{"id": "test-roman-3-4", "language": "roman", "text": "yaar waqas ne abhi tak paise wapis nahi kiye, 8000 lene hain us se", "spans": [[5, 10, "person"]]}
+{"id": "test-roman-3-5", "language": "roman", "text": "yaar samina ne abhi tak paise wapis nahi kiye, 8000 lene hain us se", "spans": [[5, 11, "person"]]}
+{"id": "test-roman-3-6", "language": "roman", "text": "yaar shahid ne abhi tak paise wapis nahi kiye, 8000 lene hain us se", "spans": [[5, 11, "person"]]}
+{"id": "test-roman-4-1", "language": "roman", "text": "ye mera naya number hai 03644338999, save kar lo - Shahid", "spans": [[24, 35, "phone"], [51, 57, "person"]]}
+{"id": "test-roman-4-2", "language": "roman", "text": "ye mera naya number hai +92 366 4698493, save kar lo - Junaid", "spans": [[24, 39, "phone"], [55, 61, "person"]]}
+{"id": "test-roman-4-3", "language": "roman", "text": "ye mera naya number hai 0380-8210357, save kar lo - Rabia", "spans": [[24, 36, "phone"], [52, 57, "person"]]}
+{"id": "test-roman-4-4", "language": "roman", "text": "ye mera naya number hai 00923889382133, save kar lo - junaid", "spans": [[24, 38, "phone"], [54, 60, "person"]]}
+{"id": "test-roman-4-5", "language": "roman", "text": "ye mera naya number hai 0384 6686498, save kar lo - faisal", "spans": [[24, 36, "phone"], [52, 58, "person"]]}
+{"id": "test-roman-4-6", "language": "roman", "text": "ye mera naya number hai 0393-5757442, save kar lo - bushra", "spans": [[24, 36, "phone"], [52, 58, "person"]]}
+{"id": "test-roman-5-1", "language": "roman", "text": "khata number 62594772286 hai aur naam Samina Abbasi, bank meezan", "spans": [[13, 24, "account"], [38, 51, "person"]]}
+{"id": "test-roman-5-2", "language": "roman", "text": "khata number 15705085806 hai aur naam iqra abbasi, bank meezan", "spans": [[13, 24, "account"], [38, 49, "person"]]}
+{"id": "test-roman-5-3", "language": "roman", "text": "khata number 72637985737667 hai aur naam faisal chaudhry, bank meezan", "spans": [[13, 27, "account"], [41, 56, "person"]]}
+{"id": "test-roman-5-4", "language": "roman", "text": "khata number 75363385385905 hai aur naam Waqas Gillani, bank meezan", "spans": [[13, 27, "account"], [41, 54, "person"]]}
+{"id": "test-roman-5-5", "language": "roman", "text": "khata number 7414-0494-568225-00-1 hai aur naam Noman Chaudhry, bank meezan", "spans": [[13, 34, "account"], [48, 62, "person"]]}
+{"id": "test-roman-5-6", "language": "roman", "text": "khata number 57359723690647 hai aur naam Junaid Gillani, bank meezan", "spans": [[13, 27, "account"], [41, 55, "person"]]}
+{"id": "test-roman-6-1", "language": "roman", "text": "ghar ka pata likh lo: House 28, Street 11, Cantt, Multan", "spans": [[22, 56, "address"]]}
+{"id": "test-roman-6-2", "language": "roman", "text": "ghar ka pata likh lo: House 26, Street 43, Cantt, Multan", "spans": [[22, 56, "address"]]}
+{"id": "test-roman-6-3", "language": "roman", "text": "ghar ka pata likh lo: house 230, street 46, g-11/2, islamabad", "spans": [[22, 61, "address"]]}
+{"id": "test-roman-6-4", "language": "roman", "text": "ghar ka pata likh lo: House 176, Street 3, Cantt, Multan", "spans": [[22, 56, "address"]]}
+{"id": "test-roman-6-5", "language": "roman", "text": "ghar ka pata likh lo: House 78, Street 33, Clifton Block 5, Karachi", "spans": [[22, 67, "address"]]}
+{"id": "test-roman-6-6", "language": "roman", "text": "ghar ka pata likh lo: h# 392, st 15, cantt, multan", "spans": [[22, 50, "address"]]}
+{"id": "test-roman-7-1", "language": "roman", "text": "Hina khala ki tabiyat theek nahi, Faisal unko hospital le gaya hai", "spans": [[0, 4, "person"], [34, 40, "person"]]}
+{"id": "test-roman-7-2", "language": "roman", "text": "Mehwish khala ki tabiyat theek nahi, Hina unko hospital le gaya hai", "spans": [[0, 7, "person"], [37, 41, "person"]]}
+{"id": "test-roman-7-3", "language": "roman", "text": "Tariq khala ki tabiyat theek nahi, tariq unko hospital le gaya hai", "spans": [[0, 5, "person"], [35, 40, "person"]]}
+{"id": "test-roman-7-4", "language": "roman", "text": "Junaid khala ki tabiyat theek nahi, Bushra unko hospital le gaya hai", "spans": [[0, 6, "person"], [36, 42, "person"]]}
+{"id": "test-roman-7-5", "language": "roman", "text": "iqra khala ki tabiyat theek nahi, rabia unko hospital le gaya hai", "spans": [[0, 4, "person"], [34, 39, "person"]]}
+{"id": "test-roman-7-6", "language": "roman", "text": "Iqra khala ki tabiyat theek nahi, samina unko hospital le gaya hai", "spans": [[0, 4, "person"], [34, 40, "person"]]}
+{"id": "test-roman-8-1", "language": "roman", "text": "bhai IBAN bhejo, mera wala ye hai PK21ZZZZ7793565564634333", "spans": [[34, 58, "iban"]]}
+{"id": "test-roman-8-2", "language": "roman", "text": "bhai IBAN bhejo, mera wala ye hai PK52ZZZZ3801217046360710", "spans": [[34, 58, "iban"]]}
+{"id": "test-roman-8-3", "language": "roman", "text": "bhai IBAN bhejo, mera wala ye hai PK45ZZZZ6585463455773074", "spans": [[34, 58, "iban"]]}
+{"id": "test-roman-8-4", "language": "roman", "text": "bhai IBAN bhejo, mera wala ye hai PK68 ZZZZ 0957 3732 9481 8773", "spans": [[34, 63, "iban"]]}
+{"id": "test-roman-8-5", "language": "roman", "text": "bhai IBAN bhejo, mera wala ye hai PK73ZZZZ1257932099372842", "spans": [[34, 58, "iban"]]}
+{"id": "test-roman-8-6", "language": "roman", "text": "bhai IBAN bhejo, mera wala ye hai PK84ZZZZ3573759222251839", "spans": [[34, 58, "iban"]]}
+{"id": "test-roman-9-1", "language": "roman", "text": "form pe naam iqra sheikh likhna aur date of birth 9/9/1996", "spans": [[13, 24, "person"], [50, 58, "dob"]]}
+{"id": "test-roman-9-2", "language": "roman", "text": "form pe naam bushra gillani likhna aur date of birth 13-10-1973", "spans": [[13, 27, "person"], [53, 63, "dob"]]}
+{"id": "test-roman-9-3", "language": "roman", "text": "form pe naam mehwish baloch likhna aur date of birth 20-05-2005", "spans": [[13, 27, "person"], [53, 63, "dob"]]}
+{"id": "test-roman-9-4", "language": "roman", "text": "form pe naam Bushra Baloch likhna aur date of birth 25 October 1994", "spans": [[13, 26, "person"], [52, 67, "dob"]]}
+{"id": "test-roman-9-5", "language": "roman", "text": "form pe naam mehwish abbasi likhna aur date of birth 6/4/1979", "spans": [[13, 27, "person"], [53, 61, "dob"]]}
+{"id": "test-roman-9-6", "language": "roman", "text": "form pe naam noman abbasi likhna aur date of birth 8 March 1982", "spans": [[13, 25, "person"], [51, 63, "dob"]]}
+{"id": "test-roman-10-1", "language": "roman", "text": "application bushrasheikh@example.com pe send ki thi 3 din pehle, koi jawab nahi aaya", "spans": [[12, 36, "email"]]}
+{"id": "test-roman-10-2", "language": "roman", "text": "application bushra_durrani@example.com pe send ki thi 3 din pehle, koi jawab nahi aaya", "spans": [[12, 38, "email"]]}
+{"id": "test-roman-10-3", "language": "roman", "text": "application saminamirza@example.com pe send ki thi 3 din pehle, koi jawab nahi aaya", "spans": [[12, 35, "email"]]}
+{"id": "test-roman-10-4", "language": "roman", "text": "application faisal.mirza@example.com pe send ki thi 3 din pehle, koi jawab nahi aaya", "spans": [[12, 36, "email"]]}
+{"id": "test-roman-10-5", "language": "roman", "text": "application hina.abbasi@example.com pe send ki thi 3 din pehle, koi jawab nahi aaya", "spans": [[12, 35, "email"]]}
+{"id": "test-roman-10-6", "language": "roman", "text": "application noman_chaudhry@example.com pe send ki thi 3 din pehle, koi jawab nahi aaya", "spans": [[12, 38, "email"]]}
+{"id": "test-roman-11-1", "language": "roman", "text": "darzi Faisal ka number do, +92 388-2296966 band ja raha hai", "spans": [[6, 12, "person"], [27, 42, "phone"]]}
+{"id": "test-roman-11-2", "language": "roman", "text": "darzi samina ka number do, +92 392 3527386 band ja raha hai", "spans": [[6, 12, "person"], [27, 42, "phone"]]}
+{"id": "test-roman-11-3", "language": "roman", "text": "darzi Noman ka number do, +92 381-1488583 band ja raha hai", "spans": [[6, 11, "person"], [26, 41, "phone"]]}
+{"id": "test-roman-11-4", "language": "roman", "text": "darzi noman ka number do, 0381 1198366 band ja raha hai", "spans": [[6, 11, "person"], [26, 38, "phone"]]}
+{"id": "test-roman-11-5", "language": "roman", "text": "darzi Junaid ka number do, 0387-5583264 band ja raha hai", "spans": [[6, 12, "person"], [27, 39, "phone"]]}
+{"id": "test-roman-11-6", "language": "roman", "text": "darzi iqra ka number do, +92 387-4624373 band ja raha hai", "spans": [[6, 10, "person"], [25, 40, "phone"]]}
+{"id": "test-roman-12-1", "language": "roman", "text": "match 7 baje hai, score 185/6 tha pichli dafa", "spans": []}
+{"id": "test-roman-13-1", "language": "roman", "text": "gari ka number LEA 1234 hai, 45 lakh mang raha hai", "spans": []}
+{"id": "test-roman-14-1", "language": "roman", "text": "atm card 5555555555554444 kho gaya hai, junaid durrani ke naam pe tha", "spans": [[9, 25, "card"], [40, 54, "person"]]}
+{"id": "test-roman-14-2", "language": "roman", "text": "atm card 4242 4242 4242 4242 kho gaya hai, Iqra Chaudhry ke naam pe tha", "spans": [[9, 28, "card"], [43, 56, "person"]]}
+{"id": "test-roman-14-3", "language": "roman", "text": "atm card 5555555555554444 kho gaya hai, Samina Abbasi ke naam pe tha", "spans": [[9, 25, "card"], [40, 53, "person"]]}
+{"id": "test-roman-14-4", "language": "roman", "text": "atm card 5105105105105100 kho gaya hai, faisal sheikh ke naam pe tha", "spans": [[9, 25, "card"], [40, 53, "person"]]}
+{"id": "test-roman-14-5", "language": "roman", "text": "atm card 5555555555554444 kho gaya hai, Iqra Chaudhry ke naam pe tha", "spans": [[9, 25, "card"], [40, 53, "person"]]}
+{"id": "test-roman-14-6", "language": "roman", "text": "atm card 5555 5555 5555 4444 kho gaya hai, Samina Mirza ke naam pe tha", "spans": [[9, 28, "card"], [43, 55, "person"]]}
+{"id": "test-ur-1-1", "language": "ur", "text": "السلام علیکم، میں طارق عباسی بات کر رہی ہوں۔ میرا نمبر ۰۴۲-۰۵۷۸۸۳۷۹ لکھ لیں۔", "spans": [[18, 28, "person"], [55, 67, "phone"]]}
+{"id": "test-ur-1-2", "language": "ur", "text": "السلام علیکم، میں ثمینہ بلوچ بات کر رہی ہوں۔ میرا نمبر ۰۴۲-۰۶۵۱۴۱۶۶ لکھ لیں۔", "spans": [[18, 28, "person"], [55, 67, "phone"]]}
+{"id": "test-ur-1-3", "language": "ur", "text": "السلام علیکم، میں جنید مرزا بات کر رہی ہوں۔ میرا نمبر 0092364 5973898 لکھ لیں۔", "spans": [[18, 27, "person"], [54, 69, "phone"]]}
+{"id": "test-ur-1-4", "language": "ur", "text": "السلام علیکم، میں ثمینہ درانی بات کر رہی ہوں۔ میرا نمبر 0092391 6200907 لکھ لیں۔", "spans": [[18, 29, "person"], [56, 71, "phone"]]}
+{"id": "test-ur-1-5", "language": "ur", "text": "السلام علیکم، میں بشریٰ گیلانی بات کر رہی ہوں۔ میرا نمبر ۰۰۹۲۳۸۴۶۲۰۲۰۹۴ لکھ لیں۔", "spans": [[18, 30, "person"], [57, 71, "phone"]]}
+{"id": "test-ur-1-6", "language": "ur", "text": "السلام علیکم، میں شاہد گیلانی بات کر رہی ہوں۔ میرا نمبر 0391 9083432 لکھ لیں۔", "spans": [[18, 29, "person"], [56, 68, "phone"]]}
+{"id": "test-ur-2-1", "language": "ur", "text": "تصدیق کی جاتی ہے کہ بشریٰ عباسی ولد مہوش فاروقی، شناختی کارڈ ۰۱۰۳۲-۹۶۳۴۹۵۳-۱، اس ادارے میں ملازم ہیں۔", "spans": [[20, 31, "person"], [36, 47, "person"], [61, 76, "cnic"]]}
+{"id": "test-ur-2-2", "language": "ur", "text": "تصدیق کی جاتی ہے کہ وقاص گیلانی ولد بشریٰ شیخ، شناختی کارڈ ۰۸۴۹۳ ۱۹۷۰۵۹۹ ۰، اس ادارے میں ملازم ہیں۔", "spans": [[20, 31, "person"], [36, 45, "person"], [59, 74, "cnic"]]}
+{"id": "test-ur-2-3", "language": "ur", "text": "تصدیق کی جاتی ہے کہ فیصل مرزا ولد حنا گیلانی، شناختی کارڈ ۰۶۸۱۲-۶۶۸۰۶۷۰-۶، اس ادارے میں ملازم ہیں۔", "spans": [[20, 29, "person"], [34, 44, "person"], [58, 73, "cnic"]]}
+{"id": "test-ur-2-4", "language": "ur", "text": "تصدیق کی جاتی ہے کہ حنا شیخ ولد اقرا مرزا، شناختی کارڈ ۰۷۰۰۳۴۷۰۰۷۴۱۹، اس ادارے میں ملازم ہیں۔", "spans": [[20, 27, "person"], [32, 41, "person"], [55, 68, "cnic"]]}
+{"id": "test-ur-2-5", "language": "ur", "text": "تصدیق کی جاتی ہے کہ نعمان مرزا ولد طارق چوہدری، شناختی کارڈ 0171340627020، اس ادارے میں ملازم ہیں۔", "spans": [[20, 30, "person"], [35, 46, "person"], [60, 73, "cnic"]]}
+{"id": "test-ur-2-6", "language": "ur", "text": "تصدیق کی جاتی ہے کہ حنا بلوچ ولد وقاص شیخ، شناختی کارڈ 03993-5888096-1، اس ادارے میں ملازم ہیں۔", "spans": [[20, 28, "person"], [33, 41, "person"], [55, 70, "cnic"]]}
+{"id": "test-ur-3-1", "language": "ur", "text": "مہوش کو بتا دیں کہ رقم مل گئی ہے۔", "spans": [[0, 4, "person"]]}
+{"id": "test-ur-3-2", "language": "ur", "text": "طارق کو بتا دیں کہ رقم مل گئی ہے۔", "spans": [[0, 4, "person"]]}
+{"id": "test-ur-3-3", "language": "ur", "text": "بشریٰ کو بتا دیں کہ رقم مل گئی ہے۔", "spans": [[0, 5, "person"]]}
+{"id": "test-ur-3-4", "language": "ur", "text": "فیصل کو بتا دیں کہ رقم مل گئی ہے۔", "spans": [[0, 4, "person"]]}
+{"id": "test-ur-3-5", "language": "ur", "text": "مہوش کو بتا دیں کہ رقم مل گئی ہے۔", "spans": [[0, 4, "person"]]}
+{"id": "test-ur-3-6", "language": "ur", "text": "نعمان کو بتا دیں کہ رقم مل گئی ہے۔", "spans": [[0, 5, "person"]]}
+{"id": "test-ur-4-1", "language": "ur", "text": "گھر کا پتہ یہ ہے: مکان نمبر 176، گلی نمبر 27، کینٹ، ملتان", "spans": [[18, 57, "address"]]}
+{"id": "test-ur-4-2", "language": "ur", "text": "گھر کا پتہ یہ ہے: مکان نمبر ۱۲، گلی نمبر ۴۳، کلفٹن، کراچی", "spans": [[18, 57, "address"]]}
+{"id": "test-ur-4-3", "language": "ur", "text": "گھر کا پتہ یہ ہے: مکان نمبر ۱۲۰، گلی نمبر ۳۳، جی الیون، اسلام آباد", "spans": [[18, 66, "address"]]}
+{"id": "test-ur-4-4", "language": "ur", "text": "گھر کا پتہ یہ ہے: مکان نمبر 34، گلی نمبر 18، کینٹ، ملتان", "spans": [[18, 56, "address"]]}
+{"id": "test-ur-4-5", "language": "ur", "text": "گھر کا پتہ یہ ہے: مکان نمبر ۳۲۰، گلی نمبر ۴۹، کلفٹن، کراچی", "spans": [[18, 58, "address"]]}
+{"id": "test-ur-4-6", "language": "ur", "text": "گھر کا پتہ یہ ہے: مکان نمبر 151، گلی نمبر 3، کینٹ، ملتان", "spans": [[18, 56, "address"]]}
+{"id": "test-ur-5-1", "language": "ur", "text": "رقم جنید شیخ کے کھاتہ نمبر ۶۲۷۸۰۹۰۴۹۲۲ میں جمع کرا دی گئی ہے۔", "spans": [[4, 12, "person"], [27, 38, "account"]]}
+{"id": "test-ur-5-2", "language": "ur", "text": "رقم رابعہ گیلانی کے کھاتہ نمبر ۸۰۲۳۲۱۷۷۰۰۷۵۹۹ میں جمع کرا دی گئی ہے۔", "spans": [[4, 16, "person"], [31, 45, "account"]]}
+{"id": "test-ur-5-3", "language": "ur", "text": "رقم طارق درانی کے کھاتہ نمبر 38459848194319 میں جمع کرا دی گئی ہے۔", "spans": [[4, 14, "person"], [29, 43, "account"]]}
+{"id": "test-ur-5-4", "language": "ur", "text": "رقم شاہد مرزا کے کھاتہ نمبر ۳۷۲۰۶۴۱۵۳۴۹۹۶۸ میں جمع کرا دی گئی ہے۔", "spans": [[4, 13, "person"], [28, 42, "account"]]}
+{"id": "test-ur-5-5", "language": "ur", "text": "رقم وقاص عباسی کے کھاتہ نمبر ۸۰۵۱۵۶۶۷۴۲۷۶۲۴ میں جمع کرا دی گئی ہے۔", "spans": [[4, 14, "person"], [29, 43, "account"]]}
+{"id": "test-ur-5-6", "language": "ur", "text": "رقم رابعہ گیلانی کے کھاتہ نمبر ۷۲۸۰۹۵۰۷۰۴۶ میں جمع کرا دی گئی ہے۔", "spans": [[4, 16, "person"], [31, 42, "account"]]}
+{"id": "test-ur-6-1", "language": "ur", "text": "مریض فیصل درانی کی تاریخ پیدائش ۲۱/۱۲/۲۰۰۵ ہے۔", "spans": [[5, 15, "person"], [32, 42, "dob"]]}
+{"id": "test-ur-6-2", "language": "ur", "text": "مریض ثمینہ بلوچ کی تاریخ پیدائش 23-06-1966 ہے۔", "spans": [[5, 15, "person"], [32, 42, "dob"]]}
+{"id": "test-ur-6-3", "language": "ur", "text": "مریض رابعہ مرزا کی تاریخ پیدائش 26-12-1970 ہے۔", "spans": [[5, 15, "person"], [32, 42, "dob"]]}
+{"id": "test-ur-6-4", "language": "ur", "text": "مریض مہوش عباسی کی تاریخ پیدائش ۲۱-۰۷-۱۹۷۸ ہے۔", "spans": [[5, 15, "person"], [32, 42, "dob"]]}
+{"id": "test-ur-6-5", "language": "ur", "text": "مریض شاہد بلوچ کی تاریخ پیدائش ۲۱-۰۵-۱۹۶۵ ہے۔", "spans": [[5, 14, "person"], [31, 41, "dob"]]}
+{"id": "test-ur-6-6", "language": "ur", "text": "مریض فیصل عباسی کی تاریخ پیدائش ۲۵/۲/۲۰۰۴ ہے۔", "spans": [[5, 15, "person"], [32, 41, "dob"]]}
+{"id": "test-ur-7-1", "language": "ur", "text": "نعمان اور شاہد کی شادی اگلے مہینے کی ۲۰ تاریخ کو ہے۔", "spans": [[0, 5, "person"], [10, 14, "person"]]}
+{"id": "test-ur-7-2", "language": "ur", "text": "بشریٰ اور جنید کی شادی اگلے مہینے کی ۲۰ تاریخ کو ہے۔", "spans": [[0, 5, "person"], [10, 14, "person"]]}
+{"id": "test-ur-7-3", "language": "ur", "text": "وقاص اور مہوش کی شادی اگلے مہینے کی ۲۰ تاریخ کو ہے۔", "spans": [[0, 4, "person"], [9, 13, "person"]]}
+{"id": "test-ur-7-4", "language": "ur", "text": "حنا اور شاہد کی شادی اگلے مہینے کی ۲۰ تاریخ کو ہے۔", "spans": [[0, 3, "person"], [8, 12, "person"]]}
+{"id": "test-ur-7-5", "language": "ur", "text": "ثمینہ اور حنا کی شادی اگلے مہینے کی ۲۰ تاریخ کو ہے۔", "spans": [[0, 5, "person"], [10, 13, "person"]]}
+{"id": "test-ur-7-6", "language": "ur", "text": "نعمان اور شاہد کی شادی اگلے مہینے کی ۲۰ تاریخ کو ہے۔", "spans": [[0, 5, "person"], [10, 14, "person"]]}
+{"id": "test-ur-8-1", "language": "ur", "text": "آپ bushra_farooqi@example.com پر لکھ سکتے ہیں یا ۰۳۸۶ ۹۵۳۹۳۵۷ پر کال کریں۔", "spans": [[3, 29, "email"], [49, 61, "phone"]]}
+{"id": "test-ur-8-2", "language": "ur", "text": "آپ bushra_baloch@example.com پر لکھ سکتے ہیں یا 0398-5739035 پر کال کریں۔", "spans": [[3, 28, "email"], [48, 60, "phone"]]}
+{"id": "test-ur-8-3", "language": "ur", "text": "آپ bushra_gillani@example.com پر لکھ سکتے ہیں یا 0366-7097390 پر کال کریں۔", "spans": [[3, 29, "email"], [49, 61, "phone"]]}
+{"id": "test-ur-8-4", "language": "ur", "text": "آپ shahid.farooqi@example.com پر لکھ سکتے ہیں یا +923697610546 پر کال کریں۔", "spans": [[3, 29, "email"], [49, 62, "phone"]]}
+{"id": "test-ur-8-5", "language": "ur", "text": "آپ samina_gillani@example.com پر لکھ سکتے ہیں یا 0368-5386360 پر کال کریں۔", "spans": [[3, 29, "email"], [49, 61, "phone"]]}
+{"id": "test-ur-8-6", "language": "ur", "text": "آپ mehwish.chaudhry@example.com پر لکھ سکتے ہیں یا 042-08183592 پر کال کریں۔", "spans": [[3, 31, "email"], [51, 63, "phone"]]}
+{"id": "test-ur-9-1", "language": "ur", "text": "مکان مالک ثمینہ شیخ نے کرایہ ۴۵۰۰۰ روپے مانگا ہے۔", "spans": [[10, 19, "person"]]}
+{"id": "test-ur-9-2", "language": "ur", "text": "مکان مالک طارق چوہدری نے کرایہ ۴۵۰۰۰ روپے مانگا ہے۔", "spans": [[10, 21, "person"]]}
+{"id": "test-ur-9-3", "language": "ur", "text": "مکان مالک جنید عباسی نے کرایہ ۴۵۰۰۰ روپے مانگا ہے۔", "spans": [[10, 20, "person"]]}
+{"id": "test-ur-9-4", "language": "ur", "text": "مکان مالک بشریٰ فاروقی نے کرایہ ۴۵۰۰۰ روپے مانگا ہے۔", "spans": [[10, 22, "person"]]}
+{"id": "test-ur-9-5", "language": "ur", "text": "مکان مالک بشریٰ مرزا نے کرایہ ۴۵۰۰۰ روپے مانگا ہے۔", "spans": [[10, 20, "person"]]}
+{"id": "test-ur-9-6", "language": "ur", "text": "مکان مالک جنید بلوچ نے کرایہ ۴۵۰۰۰ روپے مانگا ہے۔", "spans": [[10, 19, "person"]]}
+{"id": "test-ur-10-1", "language": "ur", "text": "آئی بی اے این نمبر PK05ZZZZ8748764688072939 ہے، رقم آج ہی بھیج دیں۔", "spans": [[19, 43, "iban"]]}
+{"id": "test-ur-10-2", "language": "ur", "text": "آئی بی اے این نمبر PK75ZZZZ2735072143182040 ہے، رقم آج ہی بھیج دیں۔", "spans": [[19, 43, "iban"]]}
+{"id": "test-ur-10-3", "language": "ur", "text": "آئی بی اے این نمبر PK24ZZZZ0019373555071390 ہے، رقم آج ہی بھیج دیں۔", "spans": [[19, 43, "iban"]]}
+{"id": "test-ur-10-4", "language": "ur", "text": "آئی بی اے این نمبر PK05 ZZZZ 7661 7571 9954 9488 ہے، رقم آج ہی بھیج دیں۔", "spans": [[19, 48, "iban"]]}
+{"id": "test-ur-10-5", "language": "ur", "text": "آئی بی اے این نمبر PK97 ZZZZ 6964 8136 9162 3075 ہے، رقم آج ہی بھیج دیں۔", "spans": [[19, 48, "iban"]]}
+{"id": "test-ur-10-6", "language": "ur", "text": "آئی بی اے این نمبر PK58ZZZZ4776616766056037 ہے، رقم آج ہی بھیج دیں۔", "spans": [[19, 43, "iban"]]}
+{"id": "test-ur-11-1", "language": "ur", "text": "میچ شام سات بجے شروع ہوگا اور ٹکٹ ۱۵۰۰ روپے کا ہے۔", "spans": []}
+{"id": "test-ur-12-1", "language": "ur", "text": "پرواز ۳۰۳ کراچی سے رات نو بجے روانہ ہوگی۔", "spans": []}
+{"id": "test-ur-13-1", "language": "ur", "text": "استاد جنید عباسی نے کل ۳۵ بچوں کا امتحان لیا۔", "spans": [[6, 16, "person"]]}
+{"id": "test-ur-13-2", "language": "ur", "text": "استاد جنید فاروقی نے کل ۳۵ بچوں کا امتحان لیا۔", "spans": [[6, 17, "person"]]}
+{"id": "test-ur-13-3", "language": "ur", "text": "استاد ثمینہ گیلانی نے کل ۳۵ بچوں کا امتحان لیا۔", "spans": [[6, 18, "person"]]}
+{"id": "test-ur-13-4", "language": "ur", "text": "استاد طارق درانی نے کل ۳۵ بچوں کا امتحان لیا۔", "spans": [[6, 16, "person"]]}
+{"id": "test-ur-13-5", "language": "ur", "text": "استاد اقرا عباسی نے کل ۳۵ بچوں کا امتحان لیا۔", "spans": [[6, 16, "person"]]}
+{"id": "test-ur-13-6", "language": "ur", "text": "استاد وقاص عباسی نے کل ۳۵ بچوں کا امتحان لیا۔", "spans": [[6, 16, "person"]]}
+{"id": "test-ur-14-1", "language": "ur", "text": "پاسپورٹ ZZ۹۳۹۶۹۰۹ گم ہو گیا ہے، اطلاع اقرا بلوچ کو دیں۔", "spans": [[8, 17, "passport"], [38, 47, "person"]]}
+{"id": "test-ur-14-2", "language": "ur", "text": "پاسپورٹ ZZ۲۸۲۵۵۴۹ گم ہو گیا ہے، اطلاع حنا مرزا کو دیں۔", "spans": [[8, 17, "passport"], [38, 46, "person"]]}
+{"id": "test-ur-14-3", "language": "ur", "text": "پاسپورٹ ZZ0213405 گم ہو گیا ہے، اطلاع فیصل عباسی کو دیں۔", "spans": [[8, 17, "passport"], [38, 48, "person"]]}
+{"id": "test-ur-14-4", "language": "ur", "text": "پاسپورٹ ZZ6750477 گم ہو گیا ہے، اطلاع شاہد بلوچ کو دیں۔", "spans": [[8, 17, "passport"], [38, 47, "person"]]}
+{"id": "test-ur-14-5", "language": "ur", "text": "پاسپورٹ ZZ۲۷۶۸۵۶۹ گم ہو گیا ہے، اطلاع حنا گیلانی کو دیں۔", "spans": [[8, 17, "passport"], [38, 48, "person"]]}
+{"id": "test-ur-14-6", "language": "ur", "text": "پاسپورٹ ZZ2641439 گم ہو گیا ہے، اطلاع رابعہ عباسی کو دیں۔", "spans": [[8, 17, "passport"], [38, 49, "person"]]}
