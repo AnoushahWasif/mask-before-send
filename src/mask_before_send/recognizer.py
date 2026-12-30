@@ -46,3 +46,22 @@ def word_nearby(words: re.Pattern[str], text: str, start: int, end: int) -> bool
     before = text[max(0, start - _WORDS_BEFORE) : start]
     after = text[end : end + _WORDS_AFTER]
     return bool(words.search(before) or words.search(after))
+
+
+class NamedNumberRecognizer(TextRecognizer):
+    """For shapes too ordinary to count alone: a word such as "account" has to come first."""
+
+    SHAPE: re.Pattern[str]
+    NAME: re.Pattern[str]
+    # How much text, without other digits, may stand between the word and the number.
+    DISTANCE = 30
+
+    def find(self, text: str) -> list[tuple[int, int, float]]:
+        found = []
+        for match in self.SHAPE.finditer(text):
+            before = re.search(
+                rf"\D{{0,{self.DISTANCE}}}$", text[max(0, match.start() - 40) : match.start()]
+            )
+            if self.NAME.search(before[0]):
+                found.append((*match.span(), LIKELY))
+        return found

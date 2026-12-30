@@ -2,7 +2,15 @@
 
 import re
 
-from .recognizer import LIKELY, MISTYPED, UNLIKELY, TextRecognizer, word_nearby, words
+from .recognizer import (
+    LIKELY,
+    MISTYPED,
+    UNLIKELY,
+    NamedNumberRecognizer,
+    TextRecognizer,
+    word_nearby,
+    words,
+)
 
 
 class CnicRecognizer(TextRecognizer):
@@ -113,3 +121,31 @@ class PhoneRecognizer(TextRecognizer):
             )
             found.append((start, end, LIKELY if certain else UNLIKELY))
         return found
+
+
+class AccountRecognizer(NamedNumberRecognizer):
+    """Bank and wallet account numbers. Every bank has its own length, so only the word helps."""
+
+    ENTITY = "PK_ACCOUNT"
+    # Not a date: "account opened 30-12-2026".
+    SHAPE = re.compile(
+        r"(?<!\d)(?!\d{1,2}[-./]\d{1,2}[-./]\d{4}(?!\d))(?!\d{4}[-./]\d{1,2}[-./]\d{1,2}(?!\d))"
+        r"\d(?:[ \t]?[-./_]?[ \t]?\d){7,19}(?!\d)"
+    )
+    NAME = words(
+        r"a/?c", r"acc(?:t|ount)?s?", r"kh?ata", "iban", "اکاؤنٹ", "اکاونٹ", "کھاتہ", "کھاتا"
+    )
+
+
+class PassportRecognizer(NamedNumberRecognizer):
+    ENTITY = "PK_PASSPORT"
+    SHAPE = re.compile(r"(?<![0-9A-Za-z])[A-Z]{2}[ -]?\d{7}(?![0-9A-Za-z])", re.IGNORECASE)
+    NAME = words("passports?", "پاسپورٹ")
+
+
+class TaxNumberRecognizer(NamedNumberRecognizer):
+    """National tax numbers (NTN) and sales tax registrations (STRN)."""
+
+    ENTITY = "PK_NTN"
+    SHAPE = re.compile(r"(?<!\d)\d{7}(?:[ ]?-[ ]?\d)?(?!\d)|(?<!\d)\d(?:[ -]?\d){12}(?!\d)")
+    NAME = words("ntn", "strn", "tax (?:no|number|id)", "این ٹی این")
