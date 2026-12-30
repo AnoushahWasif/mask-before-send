@@ -54,9 +54,9 @@ class CnicRecognizer(_PakistanRecognizer):
     ENTITY = "PK_CNIC"
 
     # A dash may be followed by a line break, because PDFs wrap there when copied.
-    _GAP = r"(?:[ \t]{0,2}-\s{0,2}|[ \t]{1,2})"
-    _NUMBER = re.compile(rf"(?<!\d)(?<!\d-)\d{{5}}({_GAP})?\d{{7}}({_GAP})?\d(?!\d)(?!-\d)")
-    _MISTYPED = re.compile(r"(?<!\d)(?<!\d-)\d(?:[ \t]?-?[ \t]?\d){11,13}(?!\d)(?!-\d)")
+    _GAP = r"(?:[ \t]{0,2}[-./_]{1,2}\s{0,2}|[ \t]{1,2})"
+    _NUMBER = re.compile(rf"(?<!\d)\d{{5}}({_GAP})?\d{{7}}({_GAP})?\d(?!\d)")
+    _MISTYPED = re.compile(r"(?<!\d)\d(?:[ \t]?[-./_]?[ \t]?\d){11,13}(?!\d)")
     _CONTEXT = _words(
         r"[cs]?nic(?:op)?s?",
         r"(?:national )?id(?:entity)?(?: card)?(?: (?:no|number|num))?",

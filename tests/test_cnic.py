@@ -20,6 +20,10 @@ def found(text):
         "35202\u20130000000\u20130",
         "35202\u00a00000000\u00a00",
         "35202-\n0000000-0",
+        "35202/0000000/0",
+        "35202.0000000.0",
+        "35202_0000000_0",
+        "35202--0000000--0",
         "۳۵۲۰۲-۰۰۰۰۰۰۰-۰",
         "35202\u200e-\u200e0000000\u200e-\u200e0",
     ],
@@ -65,7 +69,6 @@ def test_bare_number_without_a_word_stays_unlikely(text):
         "CNIC 35202000000",
         "CNIC 352020000000000",
         "order 352020000000",
-        "1-35202-0000000-0-1",
         "35202\n0000000\n0",
     ],
 )
@@ -82,6 +85,13 @@ def test_one_digit_off_is_still_hidden_after_the_word(number):
 
 def test_every_number_in_a_list_is_found():
     assert len(found("35202-0000000-0, 35202-0000000-1\n35202-0000000-2")) == 3
+
+
+@pytest.mark.parametrize(
+    "text", ["1-35202-0000000-0", "1.35202-0000000-0", "a)35202-0000000-0-Lahore"]
+)
+def test_number_stuck_to_other_text(text):
+    assert found(text) == [("35202-0000000-0", LIKELY)]
 
 
 def test_other_entities_are_ignored():
