@@ -7,14 +7,25 @@ from dataclasses import dataclass, field
 from presidio_analyzer import EntityRecognizer, RecognizerResult
 
 from . import labels as label
-from .general import CardRecognizer, EmailRecognizer
-from .pakistan import CnicRecognizer, IbanRecognizer, PhoneRecognizer
+from .general import BirthDateRecognizer, CardRecognizer, EmailRecognizer
+from .pakistan import (
+    AccountRecognizer,
+    CnicRecognizer,
+    IbanRecognizer,
+    PassportRecognizer,
+    PhoneRecognizer,
+    TaxNumberRecognizer,
+)
 
 THRESHOLD = 0.5
 RECOGNIZERS = (
     CnicRecognizer(),
     IbanRecognizer(),
     PhoneRecognizer(),
+    AccountRecognizer(),
+    PassportRecognizer(),
+    TaxNumberRecognizer(),
+    BirthDateRecognizer(),
     CardRecognizer(),
     EmailRecognizer(),
 )
