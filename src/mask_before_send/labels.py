@@ -3,7 +3,14 @@
 import regex
 
 # What each kind of find is called in the text the AI sees.
-NAMES = {"PK_CNIC": "CNIC", "PK_IBAN": "IBAN", "PK_PHONE": "PHONE", "LABEL_LOOKALIKE": "TEXT"}
+NAMES = {
+    "PK_CNIC": "CNIC",
+    "PK_IBAN": "IBAN",
+    "PK_PHONE": "PHONE",
+    "CARD": "CARD",
+    "EMAIL": "EMAIL",
+    "LABEL_LOOKALIKE": "TEXT",
+}
 
 # AI answers don't always copy a label exactly: [cnic_1], [CNIC 1], \[CNIC\_1\] and Urdu digits
 # all turn up.

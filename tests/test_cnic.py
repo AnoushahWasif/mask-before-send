@@ -2,7 +2,8 @@ import time
 
 import pytest
 
-from mask_before_send.pakistan import LIKELY, MISTYPED, UNLIKELY, CnicRecognizer
+from mask_before_send.pakistan import CnicRecognizer
+from mask_before_send.recognizer import LIKELY, MISTYPED, UNLIKELY
 
 recognizer = CnicRecognizer()
 

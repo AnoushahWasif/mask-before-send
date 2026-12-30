@@ -11,6 +11,8 @@ Hide personal details before text goes to an AI, and put them back in the answer
 | CNIC, NICOP | With or without dashes, ordinary or Urdu digits. One digit off still counts after a word like "CNIC" |
 | Pakistani IBAN | Also with a typo or in small letters |
 | Mobile and landline numbers | `0300-...`, `+92 300 ...`, `(042) ...` and similar |
+| Bank cards | The check digit has to fit, unless a word like "card" is nearby |
+| Email addresses | |
 
 Names, a measured miss rate, the API and the web page come next.
 
