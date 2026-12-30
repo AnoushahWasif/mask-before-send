@@ -10,6 +10,15 @@ NAMES = {"PK_CNIC": "CNIC", "PK_IBAN": "IBAN", "PK_PHONE": "PHONE", "LABEL_LOOKA
 _NAME = rf"(?P<name>{'|'.join(NAMES.values())})(?:\\?_| ) ?(?P<number>\d{{1,6}})"
 # Both brackets escaped or neither, so a backslash that belongs to the text is left alone.
 LABEL = regex.compile(rf"\\\[ ?{_NAME} ?\\\]|\[ ?{_NAME} ?\]", regex.IGNORECASE)
+_LONGEST = max(map(len, NAMES.values())) + len(r"\[ \_ 123456 \]")
+
+
+def unfinished_from(text: str) -> int:
+    """Where a label that isn't complete yet starts, or the end of the text."""
+    match = LABEL.search(text, max(0, len(text) - _LONGEST), partial=True)
+    while match and not match.partial:
+        match = LABEL.search(text, match.end(), partial=True)
+    return match.start() if match else len(text)
 
 
 def write(kind: str, number: int) -> str:

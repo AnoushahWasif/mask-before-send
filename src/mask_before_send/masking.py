@@ -71,6 +71,25 @@ def restore(text: str, labels: Mapping[str, str]) -> str:
     return label.LABEL.sub(lambda match: labels.get(label.tidy(match), match[0]), text)
 
 
+class StreamRestorer:
+    """Restores an answer that arrives in pieces, giving the same text as restoring it whole."""
+
+    def __init__(self, labels: Mapping[str, str]):
+        self._labels = labels
+        self._held = ""
+
+    def feed(self, piece: str) -> str:
+        """Everything that is safe to show so far. The start of a label is held back."""
+        text = self._held + piece
+        cut = label.unfinished_from(text)
+        self._held = text[cut:]
+        return restore(text[:cut], self._labels)
+
+    def finish(self) -> str:
+        held, self._held = self._held, ""
+        return restore(held, self._labels)
+
+
 def _other_copies(text: str, results: list[RecognizerResult]) -> list[RecognizerResult]:
     """The same details elsewhere in the text, where the recognizer didn't see them."""
     kinds = {text[r.start : r.end]: r.entity_type for r in results}

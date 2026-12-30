@@ -1,7 +1,7 @@
 import time
 
 import pytest
-from hypothesis import given, settings
+from hypothesis import given
 from hypothesis import strategies as st
 from presidio_analyzer import RecognizerResult
 
@@ -11,10 +11,6 @@ from mask_before_send.masking import _merge
 CNIC = "35202-0000000-0"
 PHONE = "0300-0000000"
 IBAN = "PK36SCBL0000001123456702"
-
-# A slow machine isn't a failure.
-settings.register_profile("untimed", deadline=None)
-settings.load_profile("untimed")
 
 # Bits that have a chance of confusing each other when they end up side by side.
 PIECES = st.sampled_from(
