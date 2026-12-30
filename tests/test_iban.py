@@ -2,7 +2,8 @@ import time
 
 import pytest
 
-from mask_before_send.pakistan import LIKELY, IbanRecognizer
+from mask_before_send.pakistan import IbanRecognizer
+from mask_before_send.recognizer import LIKELY
 
 recognizer = IbanRecognizer()
 

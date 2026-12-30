@@ -2,7 +2,8 @@ import time
 
 import pytest
 
-from mask_before_send.pakistan import LIKELY, UNLIKELY, PhoneRecognizer
+from mask_before_send.pakistan import PhoneRecognizer
+from mask_before_send.recognizer import LIKELY, UNLIKELY
 
 recognizer = PhoneRecognizer()
 
