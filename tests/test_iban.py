@@ -11,6 +11,10 @@ def found(text):
     return [(text[r.start : r.end], r.score) for r in recognizer.analyze(text, ["PK_IBAN"])]
 
 
+def test_label_stuck_to_the_number():
+    assert found("IBANPK36SCBL0000001123456702") == [("PK36SCBL0000001123456702", 1.0)]
+
+
 # The example IBAN from the public IBAN registry, not a real account.
 @pytest.mark.parametrize(
     "iban",
@@ -18,6 +22,8 @@ def found(text):
         "PK36SCBL0000001123456702",
         "PK36 SCBL 0000 0011 2345 6702",
         "PK36-SCBL-0000-0011-2345-6702",
+        "PK36/SCBL/0000/0011/2345/6702",
+        "PK36  SCBL  0000001123456702",
         "pk36scbl0000001123456702",
         "PK۳۶SCBL۰۰۰۰۰۰۱۱۲۳۴۵۶۷۰۲",
     ],

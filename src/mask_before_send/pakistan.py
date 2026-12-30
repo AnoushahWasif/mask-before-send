@@ -86,9 +86,10 @@ class IbanRecognizer(_PakistanRecognizer):
 
     ENTITY = "PK_IBAN"
 
-    _START = r"(?<![0-9A-Za-z])PK[ -]?\d[ -]?\d[ -]?[A-Z](?:[ -]?[A-Z]){3}"
-    _EXACT = re.compile(rf"{_START}(?:[ -]?[0-9A-Z]){{16}}(?![0-9A-Za-z])", re.IGNORECASE)
-    _MISTYPED = re.compile(rf"{_START}(?:[ -]?\d){{8,24}}", re.IGNORECASE)
+    _GAP = r"[ \t./_-]{0,2}"
+    _START = rf"(?:(?<![0-9A-Za-z])|(?<=IBAN))PK(?:{_GAP}\d){{2}}(?:{_GAP}[A-Z]){{4}}"
+    _EXACT = re.compile(rf"{_START}(?:{_GAP}[0-9A-Z]){{16}}(?![0-9A-Za-z])", re.IGNORECASE)
+    _MISTYPED = re.compile(rf"{_START}(?:{_GAP}\d){{8,24}}", re.IGNORECASE)
 
     def find(self, text: str) -> list[tuple[int, int, float]]:
         found = [(*m.span(), 1.0) for m in self._EXACT.finditer(text) if _iban_checks_out(m[0])]
@@ -100,7 +101,7 @@ class IbanRecognizer(_PakistanRecognizer):
 
 
 def _iban_checks_out(iban: str) -> bool:
-    compact = re.sub("[ -]", "", iban).upper()
+    compact = re.sub("[^0-9A-Za-z]", "", iban).upper()
     return int("".join(str(int(c, 36)) for c in compact[4:] + compact[:4])) % 97 == 1
 
 
@@ -109,11 +110,11 @@ class PhoneRecognizer(_PakistanRecognizer):
 
     ENTITY = "PK_PHONE"
 
-    _GAP = r"[ \t().-]{0,3}"
+    _GAP = r"[ \t()./_-]{0,3}"
     _ABROAD = rf"(?:\+|00){_GAP}92{_GAP}(?:0{_GAP})?"
     _EDGE = r"(?<![\d+])"
     _MOBILE = re.compile(
-        rf"{_EDGE}\(?(?:(?P<prefix>{_ABROAD}|92{_GAP}|0{_GAP}))?3\d\d(?:{_GAP}\d){{7}}(?!\d)(?!-\d)"
+        rf"{_EDGE}\(?(?:(?P<prefix>{_ABROAD}|0?92{_GAP}|0{_GAP}))?3\d\d(?:{_GAP}\d){{7}}(?!\d)(?!-\d)"
     )
     _LANDLINE = re.compile(
         rf"{_EDGE}\(?(?P<prefix>{_ABROAD}|0)(?P<area>[24-9]\d{{1,3}})(?P<gap>{_GAP})"
