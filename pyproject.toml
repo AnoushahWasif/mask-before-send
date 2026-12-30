@@ -5,10 +5,17 @@ description = "Hide personal details before text goes to an AI, and put them bac
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.12"
-dependencies = ["presidio-analyzer>=2.2.366"]
+dependencies = [
+    "presidio-analyzer>=2.2.366",
+    "regex>=2026.12.32",
+]
 
 [dependency-groups]
-dev = ["pytest>=8.3", "ruff>=0.17.8"]
+dev = [
+    "hypothesis>=6.179.0",
+    "pytest>=8.3",
+    "ruff>=0.17.8",
+]
 
 [build-system]
 requires = ["hatchling"]

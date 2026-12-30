@@ -1,0 +1,20 @@
+"""Labels such as [CNIC_1]: writing them, and recognising them in what an AI sends back."""
+
+import regex
+
+# What each kind of find is called in the text the AI sees.
+NAMES = {"PK_CNIC": "CNIC", "PK_IBAN": "IBAN", "PK_PHONE": "PHONE", "LABEL_LOOKALIKE": "TEXT"}
+
+# AI answers don't always copy a label exactly: [cnic_1], [CNIC 1], \[CNIC\_1\] and Urdu digits
+# all turn up.
+_NAME = rf"(?P<name>{'|'.join(NAMES.values())})(?:\\?_| ) ?(?P<number>\d{{1,6}})"
+# Both brackets escaped or neither, so a backslash that belongs to the text is left alone.
+LABEL = regex.compile(rf"\\\[ ?{_NAME} ?\\\]|\[ ?{_NAME} ?\]", regex.IGNORECASE)
+
+
+def write(kind: str, number: int) -> str:
+    return f"[{NAMES[kind]}_{number}]"
+
+
+def tidy(match) -> str:
+    return f"[{match['name'].upper()}_{int(match['number'])}]"

@@ -1,0 +1,98 @@
+"""Swap personal details for labels, and put them back."""
+
+from collections import Counter
+from collections.abc import Mapping, Sequence
+from dataclasses import dataclass, field
+
+from presidio_analyzer import EntityRecognizer, RecognizerResult
+
+from . import labels as label
+from .pakistan import CnicRecognizer, IbanRecognizer, PhoneRecognizer
+
+THRESHOLD = 0.5
+RECOGNIZERS = (CnicRecognizer(), IbanRecognizer(), PhoneRecognizer())
+
+
+@dataclass(frozen=True)
+class Find:
+    kind: str
+    start: int
+    end: int
+    score: float
+    label: str
+
+
+@dataclass(frozen=True)
+class Masked:
+    text: str
+    finds: tuple[Find, ...]
+    # Kept out of repr so that logging a result doesn't print the details.
+    labels: Mapping[str, str] = field(repr=False)
+
+
+def mask(
+    text: str,
+    recognizers: Sequence[EntityRecognizer] = RECOGNIZERS,
+    threshold: float = THRESHOLD,
+) -> Masked:
+    results = [
+        result
+        for recognizer in recognizers
+        for result in recognizer.analyze(text, recognizer.supported_entities, None)
+        if result.score >= threshold
+    ]
+    results += _other_copies(text, results)
+    # Text that already looks like a label gets one of its own. Otherwise a "[CNIC_1]" typed by
+    # someone else would turn into a real number when the answer is restored.
+    results += [
+        RecognizerResult("LABEL_LOOKALIKE", *match.span(), 1.0)
+        for match in label.LABEL.finditer(text)
+    ]
+
+    pieces, finds = [], []
+    label_of: dict[tuple[str, str], str] = {}
+    counts: Counter[str] = Counter()
+    position = 0
+    for found in _merge(results):
+        value = text[found.start : found.end]
+        key = (found.entity_type, value)
+        if key not in label_of:
+            counts[found.entity_type] += 1
+            label_of[key] = label.write(found.entity_type, counts[found.entity_type])
+        pieces += [text[position : found.start], label_of[key]]
+        finds.append(Find(found.entity_type, found.start, found.end, found.score, label_of[key]))
+        position = found.end
+    pieces.append(text[position:])
+    return Masked("".join(pieces), tuple(finds), {name: key[1] for key, name in label_of.items()})
+
+
+def restore(text: str, labels: Mapping[str, str]) -> str:
+    """Put the details back. Labels that were never handed out stay as they are."""
+    return label.LABEL.sub(lambda match: labels.get(label.tidy(match), match[0]), text)
+
+
+def _other_copies(text: str, results: list[RecognizerResult]) -> list[RecognizerResult]:
+    """The same details elsewhere in the text, where the recognizer didn't see them."""
+    kinds = {text[r.start : r.end]: r.entity_type for r in results}
+    # One pass per length stays quick with thousands of details, where searching for each doesn't.
+    return [
+        RecognizerResult(kinds[text[start : start + length]], start, start + length, THRESHOLD)
+        for length in {len(value) for value in kinds}
+        for start in range(len(text) - length + 1)
+        if text[start : start + length] in kinds
+    ]
+
+
+def _merge(results: list[RecognizerResult]) -> list[RecognizerResult]:
+    """Join overlapping finds into one that covers them all, named after the surest."""
+    merged: list[RecognizerResult] = []
+    for result in sorted(results, key=lambda r: (r.start, r.end)):
+        if not merged or result.start >= merged[-1].end:
+            merged.append(result)
+            continue
+        last = merged[-1]
+        surest = max(last, result, key=lambda r: (r.score, r.end - r.start))
+        merged[-1] = RecognizerResult(
+            surest.entity_type, last.start, max(last.end, result.end), surest.score
+        )
+    return merged
