@@ -1,11 +1,13 @@
 import time
 
 import pytest
+from conftest import mask_with_rules as mask
 from hypothesis import given
 from hypothesis import strategies as st
 from presidio_analyzer import RecognizerResult
 
-from mask_before_send import mask, restore
+import mask_before_send
+from mask_before_send import restore
 from mask_before_send.masking import _merge
 
 CNIC = "35202-0000000-0"
@@ -97,7 +99,7 @@ def test_a_failing_recognizer_gives_no_text_at_all():
             raise RuntimeError("model gone")
 
     with pytest.raises(RuntimeError):
-        mask(f"CNIC {CNIC}", recognizers=[Broken()])
+        mask_before_send.mask(f"CNIC {CNIC}", recognizers=[Broken()])
 
 
 def test_overlapping_finds_are_joined():

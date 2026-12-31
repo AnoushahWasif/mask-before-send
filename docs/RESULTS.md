@@ -1,5 +1,14 @@
 # Results
 
+## Tuning set, 31 December 2026, with names and addresses
+
+| | This tool | Without the name model | Presidio as it comes |
+|---|---|---|---|
+| **All details missed** | **3 of 444 (1%)** | 204 (46%) | 137 (31%) |
+| False alarms in 222 messages | 4 | 0 | 226 |
+
+These are the messages the tool was tuned on, so 1% is too good to believe. The test set decides.
+
 ## Tuning set, 31 December 2026, before the name step
 
 222 made-up messages with 444 details. A detail counts as missed if any letter or digit of it stays visible.
@@ -42,5 +51,7 @@ Six free models on the tuning set, each with a least score of 0.5. They run on a
 | openai/privacy-filter | Apache-2.0 | 0 of 78 | 53 of 66 | 52 of 60 | 57 |
 
 The first one is used. False alarms include addresses the GLiNER models and the privacy filter report, which this tool finds with rules instead. Four of the six miss at most one name in tidy English; Roman Urdu in small letters ("sana awan", "bilal baji") is what separates them.
+
+Then 30 settings of that model, still on the tuning set. Asking for "person name" with a least score of 0.3 missed 3 names with 4 false alarms, and 0.4 gave the same. That is what the tool uses.
 
 `bench/try_names.py` repeats this. The Name models job in CI runs it by hand.
