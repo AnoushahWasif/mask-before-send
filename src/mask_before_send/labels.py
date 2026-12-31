@@ -4,6 +4,7 @@ import regex
 
 # What each kind of find is called in the text the AI sees.
 NAMES = {
+    "PERSON": "PERSON",
     "PK_CNIC": "CNIC",
     "PK_IBAN": "IBAN",
     "PK_PHONE": "PHONE",

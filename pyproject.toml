@@ -10,6 +10,10 @@ dependencies = [
     "regex>=2026.12.32",
 ]
 
+[project.optional-dependencies]
+# Finds names. Large, because it brings PyTorch.
+names = ["gliner>=0.2.29", "torch>=2.6"]
+
 [dependency-groups]
 dev = [
     "hypothesis>=6.179.0",
@@ -24,6 +28,14 @@ build-backend = "hatchling.build"
 [tool.hatch.build.targets.wheel]
 packages = ["src/mask_before_send"]
 
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+
 [tool.ruff]
 line-length = 100
 target-version = "py312"
@@ -33,3 +45,6 @@ select = ["E", "F", "I", "B", "UP", "SIM"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = ["tests"]
+markers = ["model: needs the names extra and downloads the model"]
+addopts = "-m 'not model'"

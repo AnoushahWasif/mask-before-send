@@ -9,6 +9,7 @@ from presidio_analyzer import EntityRecognizer, RecognizerResult
 from . import labels as label
 from .address import AddressRecognizer
 from .general import BirthDateRecognizer, CardRecognizer, EmailRecognizer
+from .names import NameRecognizer
 from .pakistan import (
     AccountRecognizer,
     CnicRecognizer,
@@ -19,7 +20,8 @@ from .pakistan import (
 )
 
 THRESHOLD = 0.5
-RECOGNIZERS = (
+# Everything that works without the language model.
+RULES = (
     CnicRecognizer(),
     IbanRecognizer(),
     PhoneRecognizer(),
@@ -52,7 +54,7 @@ class Masked:
 
 def mask(
     text: str,
-    recognizers: Sequence[EntityRecognizer] = RECOGNIZERS,
+    recognizers: Sequence[EntityRecognizer] = (*RULES, NameRecognizer()),
     threshold: float = THRESHOLD,
 ) -> Masked:
     results = [
@@ -112,7 +114,22 @@ class StreamRestorer:
 
 def _other_copies(text: str, results: list[RecognizerResult]) -> list[RecognizerResult]:
     """The same details elsewhere in the text, where the recognizer didn't see them."""
-    kinds = {text[r.start : r.end]: r.entity_type for r in results}
+    details = {text[r.start : r.end]: r.entity_type for r in results if r.entity_type != "PERSON"}
+    copies = _occurrences(text, details)
+    # Names also count in capitals or small letters, but only as whole words: not "Ali" in "Alice".
+    lowered = _lower(text)
+    names = {lowered[r.start : r.end]: "PERSON" for r in results if r.entity_type == "PERSON"}
+    copies += [
+        copy
+        for copy in _occurrences(lowered, names)
+        if not (
+            text[copy.start - 1 : copy.start].isalnum() or text[copy.end : copy.end + 1].isalnum()
+        )
+    ]
+    return copies
+
+
+def _occurrences(text: str, kinds: Mapping[str, str]) -> list[RecognizerResult]:
     # One pass per length stays quick with thousands of details, where searching for each doesn't.
     return [
         RecognizerResult(kinds[text[start : start + length]], start, start + length, THRESHOLD)
@@ -120,6 +137,11 @@ def _other_copies(text: str, results: list[RecognizerResult]) -> list[Recognizer
         for start in range(len(text) - length + 1)
         if text[start : start + length] in kinds
     ]
+
+
+def _lower(text: str) -> str:
+    """Lower case without changing the length, which str.lower() does for a few letters."""
+    return "".join(low if len(low := char.lower()) == 1 else char for char in text)
 
 
 def _merge(results: list[RecognizerResult]) -> list[RecognizerResult]:
