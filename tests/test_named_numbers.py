@@ -1,8 +1,8 @@
 import time
 
 import pytest
+from conftest import mask_with_rules as mask
 
-from mask_before_send import mask
 from mask_before_send.general import BirthDateRecognizer
 from mask_before_send.pakistan import AccountRecognizer, PassportRecognizer, TaxNumberRecognizer
 
