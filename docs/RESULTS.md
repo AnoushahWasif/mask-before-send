@@ -27,3 +27,20 @@ Presidio is ahead overall for now, because it looks for names and this tool does
 - The test set has other sentences and other names. It's hashed in `bench/data/sha256.json` and hasn't been scored. That happens once, after the name step.
 
 Run it with `uv run python bench/score.py ours`. Presidio runs in the Benchmark job in CI.
+
+## Choosing a model for names, 31 December 2026
+
+Six free models on the tuning set, each with a least score of 0.5. They run on a normal processor, at 100 to 155 ms per message on a GitHub machine.
+
+| Model | Licence | Names missed: English | Roman Urdu | Urdu | False alarms |
+|---|---|---|---|---|---|
+| **E3-JSI/gliner-multi-pii-domains-v1** | Apache-2.0 | **0 of 78** | **4 of 66** | **0 of 60** | 17 |
+| urchade/gliner_multi_pii-v1 | Apache-2.0 | 0 of 78 | 5 of 66 | 0 of 60 | 22 |
+| urchade/gliner_multi-v2.1 | Apache-2.0 | 1 of 78 | 8 of 66 | 0 of 60 | 46 |
+| Sankalp-Bahad/Monolingual-Urdu-NER-Model | CC BY 4.0 | 3 of 78 | 19 of 66 | 8 of 60 | 12 |
+| julian-schelb/roberta-ner-multilingual | MIT | 14 of 78 | 24 of 66 | 6 of 60 | 2 |
+| openai/privacy-filter | Apache-2.0 | 0 of 78 | 53 of 66 | 52 of 60 | 57 |
+
+The first one is used. False alarms include addresses the GLiNER models and the privacy filter report, which this tool finds with rules instead. Four of the six miss at most one name in tidy English; Roman Urdu in small letters ("sana awan", "bilal baji") is what separates them.
+
+`bench/try_names.py` repeats this. The Name models job in CI runs it by hand.

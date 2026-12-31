@@ -1,9 +1,8 @@
 name: Name models
 
+# Downloads 10 GB of models, so it only runs by hand.
 on:
   workflow_dispatch:
-  pull_request:
-    paths: ["bench/try_names.py", ".github/workflows/name-models.yml"]
 
 permissions:
   contents: read
