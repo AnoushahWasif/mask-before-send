@@ -52,7 +52,9 @@ class IbanRecognizer(TextRecognizer):
     ENTITY = "PK_IBAN"
 
     _GAP = r"[ \t./_-]{0,2}"
-    _START = rf"(?:(?<![0-9A-Za-z])|(?<=IBAN))PK(?:{_GAP}\d){{2}}(?:{_GAP}[A-Z]){{4}}"
+    # Keep mistyped identifiers private too. The bank identifier is four
+    # alphanumeric characters in the registry format, not four letters only.
+    _START = rf"(?:(?<![0-9A-Za-z])|(?<=IBAN))PK(?:{_GAP}\d){{2}}(?:{_GAP}[A-Z0-9]){{4}}"
     _EXACT = re.compile(rf"{_START}(?:{_GAP}[0-9A-Z]){{16}}(?![0-9A-Za-z])", re.IGNORECASE)
     _MISTYPED = re.compile(rf"{_START}(?:{_GAP}\d){{8,24}}", re.IGNORECASE)
 
