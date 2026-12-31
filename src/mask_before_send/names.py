@@ -3,12 +3,14 @@
 import re
 from functools import cache
 
-from .recognizer import TextRecognizer
+from .recognizer import LIKELY, TextRecognizer
 
 MODEL = "E3-JSI/gliner-multi-pii-domains-v1"
 # Pinned, so the measured miss rate belongs to the model people actually get.
 REVISION = "66b7951b1e020535d2f470d4b35bc90149a1ed0d"
-LEAST_SCORE = 0.5
+# Both picked on the tuning set, see docs/RESULTS.md.
+ASK_FOR = "person name"
+LEAST_SCORE = 0.3
 
 # The model ignores what comes after its limit without saying so. These stay well below it.
 WORDS_AT_ONCE = 150
@@ -44,8 +46,8 @@ class NameRecognizer(TextRecognizer):
         model = self._model or load_model()
         found = []
         for start, end in self._windows(text):
-            for name in model.predict_entities(text[start:end], ["person"], threshold=LEAST_SCORE):
-                found.append((start + name["start"], start + name["end"], name["score"]))
+            for name in model.predict_entities(text[start:end], [ASK_FOR], threshold=LEAST_SCORE):
+                found.append((start + name["start"], start + name["end"], LIKELY))
         return found
 
     def _windows(self, text: str) -> list[tuple[int, int]]:

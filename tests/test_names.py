@@ -18,7 +18,7 @@ class FakeModel:
         words = list(re.finditer(r"\w+|[^\w\s]", text))
         seen = text[: words[383].end()] if len(words) > 384 else text
         return [
-            {"start": m.start(), "end": m.end(), "label": "person", "score": 0.9}
+            {"start": m.start(), "end": m.end(), "label": labels[0], "score": threshold}
             for m in re.finditer(rf"\b{re.escape(self.name)}\b", seen)
         ]
 
