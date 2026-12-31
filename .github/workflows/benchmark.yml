@@ -2,14 +2,21 @@ name: Benchmark
 
 on:
   workflow_dispatch:
+    inputs:
+      test:
+        description: Score the locked test set. Once.
+        type: boolean
   pull_request:
     paths: ["bench/**", "src/**", "uv.lock", ".github/workflows/benchmark.yml"]
 
 permissions:
   contents: read
 
+env:
+  SPLIT: ${{ inputs.test && '--test' || '' }}
+
 jobs:
-  tuning-set:
+  score:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -22,7 +29,7 @@ jobs:
       # The model Presidio uses when nothing is configured.
       - run: uv pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_lg-3.8.0/en_core_web_lg-3.8.0-py3-none-any.whl
       - run: |
-          uv run --no-sync python bench/score.py ours --details | tee -a "$GITHUB_STEP_SUMMARY"
+          uv run --no-sync python bench/score.py ours $SPLIT --details | tee -a "$GITHUB_STEP_SUMMARY"
           for tool in rules presidio; do
-            uv run --no-sync python bench/score.py $tool | tee -a "$GITHUB_STEP_SUMMARY"
+            uv run --no-sync python bench/score.py $tool $SPLIT | tee -a "$GITHUB_STEP_SUMMARY"
           done

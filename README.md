@@ -15,10 +15,17 @@ Hide personal details before text goes to an AI, and put them back in the answer
 | Addresses | Two or more parts together, such as house, street, sector and city |
 | Bank cards | The check digit has to fit, unless a word like "card" is nearby |
 | Email addresses | |
+| Names of people | Needs the language model, see below |
 
-Names, addresses, the API and the web page come next.
+The API and the web page come next.
 
 ## Use it from Python
+
+```
+uv sync --extra names
+```
+
+This brings PyTorch, and the first use downloads a model of about 1.2 GB. After that everything runs on your computer.
 
 ```python
 from mask_before_send import mask, restore
@@ -31,6 +38,8 @@ restore(answer, masked.labels)  # "I'll call 0300-0000000 about 35202-0000000-0.
 ```
 
 `masked.labels` holds the real details, so keep it on your computer.
+
+Without the model, `mask` stops with an error, because names would be left visible. To accept that, use `mask(text, RULES)`.
 
 ## How much it misses
 
