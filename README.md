@@ -2,7 +2,7 @@
 
 Hide personal details before text goes to an AI, and put them back in the answer. Runs on your own computer, for English, Roman Urdu and Urdu.
 
-**Early days.** Nothing here is ready to rely on yet. The design is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+**Early days.** Finding, hiding and restoring work from Python. There is no app yet. The design is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## What it finds so far
 
@@ -43,7 +43,19 @@ Without the model, `mask` stops with an error, because names would be left visib
 
 ## How much it misses
 
-**55% of the details in the tuning messages**, because names and addresses aren't covered yet. Presidio on its own misses 31%, with about one false alarm per message. This tool has none so far. All the numbers and their limits are in [docs/RESULTS.md](docs/RESULTS.md).
+On a test set that was locked away while the tool was built, and scored once:
+
+| 408 made-up details in 222 messages | This tool | Presidio as it comes |
+|---|---|---|
+| **Missed** | **4 (1%)** | 132 (32%) |
+| English | 1 of 168 | 29 |
+| Roman Urdu | 3 of 120 | 29 |
+| Urdu | 0 of 120 | 74 |
+| False alarms | 8 | 176 |
+
+**Expect worse on real messages.** These are short and tidy, and the same person wrote them and the rules. Presidio isn't made for Urdu or Pakistani formats, so this shows the gap being filled, not that Presidio is bad. More in [docs/RESULTS.md](docs/RESULTS.md).
+
+It will miss some details. Look at the result before you send it.
 
 ## Run the tests
 

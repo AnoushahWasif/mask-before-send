@@ -1,5 +1,25 @@
 # Results
 
+## Test set, 31 December 2026, scored once
+
+222 made-up messages with 408 details, in sentences and with names that weren't used for tuning. The file was hashed before the name step. It ran on commit `dd680a4` in [this CI run](https://github.com/AnoushahWasif/mask-before-send/actions/runs/52956517567), and nothing was changed afterwards to improve it.
+
+| | This tool | Without the name model | Presidio as it comes |
+|---|---|---|---|
+| **All details missed** | **4 of 408 (1%)** | 204 (50%) | **132 (32%)** |
+| Messages with at least one miss | 4 of 216 | 174 | 103 |
+| English | 1 of 168 | 78 | 29 |
+| Roman Urdu | 3 of 120 | 60 | 29 |
+| Urdu | 0 of 120 | 66 | 74 |
+| Names | 4 of 204 | 204 | 72 |
+| Addresses | 0 of 24 | 0 | 24 |
+| Numbers, dates and emails | 0 of 180 | 0 | 36 |
+| False alarms in 222 messages | 8 | 0 | 176 |
+
+Missed: "Hina" twice, "noman abbasi" and one "Mehwish Sheikh". Six of the eight false alarms are the word "bhai" (brother).
+
+Expect worse on real messages. These are short and tidy, and the same person wrote them and the rules. The 408 details come from 42 sentences, so they aren't 408 independent tries. The test set is used up now; the next one should be written by other people.
+
 ## Tuning set, 31 December 2026, with names and addresses
 
 | | This tool | Without the name model | Presidio as it comes |
@@ -7,7 +27,7 @@
 | **All details missed** | **3 of 444 (1%)** | 204 (46%) | 137 (31%) |
 | False alarms in 222 messages | 4 | 0 | 226 |
 
-These are the messages the tool was tuned on, so 1% is too good to believe. The test set decides.
+These are the messages the tool was tuned on, so 1% is too good to believe. The test set above is the better guide.
 
 ## Tuning set, 31 December 2026, before the name step
 
@@ -33,7 +53,7 @@ Presidio is ahead overall for now, because it looks for names and this tool does
 - The same person wrote the rules and the sentences, so "0 of 198" shows the rules do what was intended. It doesn't show how they do on messages from strangers.
 - Each sentence is filled up to six times, so 444 details are fewer independent tries than they look.
 - The messages are short and tidy. Real ones have more typos.
-- The test set has other sentences and other names. It's hashed in `bench/data/sha256.json` and hasn't been scored. That happens once, after the name step.
+- The test set has other sentences and other names. It was hashed in `bench/data/sha256.json` before the name step.
 
 Run it with `uv run python bench/score.py ours`. Presidio runs in the Benchmark job in CI.
 
