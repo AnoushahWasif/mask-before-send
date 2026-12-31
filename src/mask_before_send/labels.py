@@ -11,6 +11,7 @@ NAMES = {
     "PK_PASSPORT": "PASSPORT",
     "PK_NTN": "NTN",
     "BIRTH_DATE": "DOB",
+    "ADDRESS": "ADDRESS",
     "CARD": "CARD",
     "EMAIL": "EMAIL",
     "LABEL_LOOKALIKE": "TEXT",

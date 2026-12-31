@@ -12,6 +12,7 @@ Hide personal details before text goes to an AI, and put them back in the answer
 | Pakistani IBAN | Also with a typo or in small letters |
 | Mobile and landline numbers | `0300-...`, `+92 300 ...`, `(042) ...` and similar |
 | Account numbers, passports, NTN, birth dates | Only after a word such as "A/C", "passport", "NTN" or "born" |
+| Addresses | Two or more parts together, such as house, street, sector and city |
 | Bank cards | The check digit has to fit, unless a word like "card" is nearby |
 | Email addresses | |
 

@@ -7,6 +7,7 @@ from dataclasses import dataclass, field
 from presidio_analyzer import EntityRecognizer, RecognizerResult
 
 from . import labels as label
+from .address import AddressRecognizer
 from .general import BirthDateRecognizer, CardRecognizer, EmailRecognizer
 from .pakistan import (
     AccountRecognizer,
@@ -26,6 +27,7 @@ RECOGNIZERS = (
     PassportRecognizer(),
     TaxNumberRecognizer(),
     BirthDateRecognizer(),
+    AddressRecognizer(),
     CardRecognizer(),
     EmailRecognizer(),
 )
