@@ -1,0 +1,34 @@
+name: Name models
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ["bench/try_names.py", ".github/workflows/name-models.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  try:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        model:
+          - urchade/gliner_multi-v2.1 443d26d654e0324125a96bebd8e796c14ff2efe6
+          - urchade/gliner_multi_pii-v1 1fcf13e85f4eef5394e1fcd406cf2ca9ea82351d
+          - E3-JSI/gliner-multi-pii-domains-v1 66b7951b1e020535d2f470d4b35bc90149a1ed0d
+          - julian-schelb/roberta-ner-multilingual d0a19147f3bb0065c8091459e3d35405ce9d48da
+          - Sankalp-Bahad/Monolingual-Urdu-NER-Model 388c82b8376cfaf63ef56e4c22720c968fb754d0
+          - openai/privacy-filter 7ffa9a043d54d1be65afb281eddf0ffbe629385b
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --frozen
+      - run: uv pip install --torch-backend cpu torch transformers gliner sentencepiece tiktoken protobuf
+      - run: uv run --no-sync python bench/try_names.py $MODEL | tee -a "$GITHUB_STEP_SUMMARY"
+        env:
+          MODEL: ${{ matrix.model }}
