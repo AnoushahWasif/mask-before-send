@@ -27,7 +27,7 @@ def main(arguments: list[str] | None = None) -> int:
     try:
         import uvicorn
 
-        from .app import create_app
+        from .app import PAGE, create_app
         from .model import Ollama
     except ImportError:
         print("The service needs: pip install mask-before-send[api]", file=sys.stderr)
@@ -63,6 +63,10 @@ def main(arguments: list[str] | None = None) -> int:
         names_hidden=not options.without_names,
     )
     print(f"Listening on http://127.0.0.1:{options.port}, only for this computer.")
+    if (PAGE / "index.html").is_file():
+        print(f"Open http://127.0.0.1:{options.port}/#token={token}")
+    else:
+        print("The web page isn't built, see the README. Programs can use the service already.")
     print(f"Token, new at every start: {token}")
     # No choice of address on purpose: there is one user, and no encryption.
     uvicorn.run(app, host="127.0.0.1", port=options.port, log_config=None, access_log=False)

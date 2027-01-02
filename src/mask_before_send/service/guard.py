@@ -14,6 +14,11 @@ HEADERS = {
     b"x-content-type-options": b"nosniff",
     b"referrer-policy": b"no-referrer",
     b"cross-origin-resource-policy": b"same-origin",
+    b"x-frame-options": b"DENY",
+    # Nothing from elsewhere, and nowhere else to send anything to.
+    b"content-security-policy": b"default-src 'none'; script-src 'self'; style-src 'self'; "
+    b"img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; "
+    b"frame-ancestors 'none'",
 }
 
 
@@ -45,7 +50,7 @@ class Guard:
                 message["headers"] = [*message.get("headers", []), *HEADERS.items()]
             await send(message)
 
-        refused = self._refuse(Headers(scope=scope))
+        refused = self._refuse(scope)
         if refused:
             return await refused(scope, receive, send_guarded)
 
@@ -78,11 +83,15 @@ class Guard:
                     scope, receive, send_guarded
                 )
 
-    def _refuse(self, headers: Headers) -> JSONResponse | None:
+    def _refuse(self, scope: Scope) -> JSONResponse | None:
+        headers = Headers(scope=scope)
         if headers.getlist("host") not in [[host] for host in self._hosts]:
             return refusal(403, "wrong_host", "Open this on the computer it runs on.")
         if any(origin not in self._origins for origin in headers.getlist("origin")):
             return refusal(403, "wrong_origin", "Another website can't use this.")
+        # The page has no secrets in it. It gets the token from the part of the address after the #.
+        if scope["method"] in ("GET", "HEAD"):
+            return None
         given = headers.get("authorization", "").encode("latin-1")
         if not secrets.compare_digest(given, self._token):
             return refusal(401, "wrong_token", "Use the address shown when the service started.")

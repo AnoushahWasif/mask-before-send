@@ -1,8 +1,9 @@
 """Swap personal details for labels, and put them back."""
 
 from collections import Counter
-from collections.abc import Mapping, Sequence
+from collections.abc import Collection, Mapping, Sequence
 from dataclasses import dataclass, field
+from types import MappingProxyType
 
 from presidio_analyzer import EntityRecognizer, RecognizerResult
 
@@ -56,13 +57,18 @@ def mask(
     text: str,
     recognizers: Sequence[EntityRecognizer] = (*RULES, NameRecognizer()),
     threshold: float = THRESHOLD,
+    also: Mapping[str, str] = MappingProxyType({}),
+    leave: Collection[str] = (),
 ) -> Masked:
+    """`also` hides more: the text and what kind of detail it is. `leave` keeps found details
+    visible. Both are corrections by a person who looked at the result."""
     results = [
         result
         for recognizer in recognizers
         for result in recognizer.analyze(text, recognizer.supported_entities, None)
         if result.score >= threshold
     ]
+    results += [r for r in _occurrences(text, also) if r.end > r.start]
     results += _other_copies(text, results)
     # Text that already looks like a label gets one of its own. Otherwise a "[CNIC_1]" typed by
     # someone else would turn into a real number when the answer is restored.
@@ -77,6 +83,9 @@ def mask(
     position = 0
     for found in _merge(results):
         value = text[found.start : found.end]
+        # Hiding wins over leaving, and what looks like a label is never left.
+        if value in leave and value not in also and not label.LABEL.search(value):
+            continue
         key = (found.entity_type, value)
         if key not in label_of:
             counts[found.entity_type] += 1

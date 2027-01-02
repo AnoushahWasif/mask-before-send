@@ -15,6 +15,8 @@ NAMES = {
     "ADDRESS": "ADDRESS",
     "CARD": "CARD",
     "EMAIL": "EMAIL",
+    # Something a person marked that isn't any of the above.
+    "OTHER": "DETAIL",
     "LABEL_LOOKALIKE": "TEXT",
 }
 
