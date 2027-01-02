@@ -12,3 +12,8 @@ node_modules/
 .DS_Store
 .vscode/
 .idea/
+
+# Built from web/
+src/mask_before_send/service/page/
+test-results/
+playwright-report/
