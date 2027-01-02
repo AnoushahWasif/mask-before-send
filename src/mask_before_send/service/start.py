@@ -15,7 +15,7 @@ def main(arguments: list[str] | None = None) -> int:
         prog="mask-before-send", description="Hide personal details before an AI sees a text."
     )
     parser.add_argument("--port", type=int, default=8765)
-    parser.add_argument("--model", default="qwen3:4b", help="a model that Ollama has")
+    parser.add_argument("--model", default="qwen3:4b-instruct", help="a model that Ollama has")
     parser.add_argument("--ollama", default="http://127.0.0.1:11434", help="where Ollama listens")
     parser.add_argument(
         "--without-names", action="store_true", help="leave names of people visible"

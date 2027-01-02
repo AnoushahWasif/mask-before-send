@@ -8,10 +8,11 @@ from urllib.parse import urlsplit
 import httpx
 
 INSTRUCTIONS = (
-    "Some details in the user's text were replaced by labels in square brackets, such as "
-    "[PERSON_1] or [PHONE_2]. Each label stands for one real detail. Write a label exactly as it "
-    "is whenever you mean that detail. Never guess what is behind a label and never make up new "
-    "labels. Answer in the language of the user's text."
+    "You are a helpful assistant. Do what the user asks and write the answer itself: don't repeat "
+    "the request. Answer in the language and script the user writes in. "
+    "For privacy, some details were swapped for labels like [PERSON_1] or [PHONE_2]. Treat a label "
+    "as the detail it stands for, and write it exactly the same, with the brackets. Don't mention "
+    "the labels, and don't invent new ones."
 )
 
 

@@ -45,7 +45,7 @@ Without the model, `mask` stops with an error, because names would be left visib
 
 ```
 uv sync --extra names --extra api
-ollama pull qwen3:4b
+ollama pull qwen3:4b-instruct
 uv run mask-before-send
 ```
 
