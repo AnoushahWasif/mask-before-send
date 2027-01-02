@@ -51,6 +51,7 @@ test('Urdu lines start on the right, with the number the right way round', async
 
 test('works with the keyboard only', async ({ page }) => {
   await page.goto('/#token=e2e-token');
+  await expect(page.getByRole('textbox')).toBeVisible();
   await page.keyboard.press('Tab');
   await page.keyboard.type('call 0300-0000000');
   await page.keyboard.press('Tab');
