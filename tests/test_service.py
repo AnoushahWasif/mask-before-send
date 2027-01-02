@@ -2,6 +2,7 @@ import json
 import logging
 import threading
 import time
+from pathlib import Path
 
 import httpx
 import pytest
@@ -40,9 +41,9 @@ class FakeOllama(httpx.AsyncBaseTransport):
 def start():
     opened = []
 
-    def start(transport=None, hide=mask_with_rules, **limits):
+    def start(transport=None, hide=mask_with_rules, page=Path("none"), **limits):
         ollama = Ollama("http://127.0.0.1:11434", "test", transport=transport or FakeOllama("Hi"))
-        app = create_app(TOKEN, PORT, ollama, hide=hide, limits=Limits(**limits))
+        app = create_app(TOKEN, PORT, ollama, hide=hide, limits=Limits(**limits), page=page)
         client = TestClient(app, base_url=HOME, headers={"Authorization": f"Bearer {TOKEN}"})
         client.__enter__()
         opened.append(client)
@@ -140,7 +141,7 @@ def test_an_endless_answer_is_cut_off(start):
 
 
 def test_nothing_is_returned_or_logged_when_hiding_fails(start, caplog):
-    def fail(text):
+    def fail(text, **_):
         raise ValueError(f"cannot read {text}")
 
     ollama = FakeOllama("Hi")
@@ -153,7 +154,7 @@ def test_nothing_is_returned_or_logged_when_hiding_fails(start, caplog):
 
 
 def test_says_when_names_cannot_be_found(start):
-    def no_names(text):
+    def no_names(text, **_):
         raise NamesNotAvailable
 
     response = start(hide=no_names).post("/mask", json={"text": TEXT})
@@ -164,7 +165,7 @@ def test_slow_hiding_is_refused_and_does_not_pile_up(start):
     release = threading.Event()
     began = []
 
-    def slow(text):
+    def slow(text, **_):
         began.append(text)
         release.wait(20)
         return mask_with_rules(text)
@@ -271,11 +272,54 @@ def test_who_may_use_it(start, headers, status):
     assert "access-control-allow-origin" not in response.headers
 
 
-@pytest.mark.parametrize("path", ["/docs", "/openapi.json", "/mask"])
-def test_nothing_to_look_at_without_the_token(start, path):
+@pytest.mark.parametrize("path", ["/docs", "/openapi.json", "/mask", "/../pyproject.toml"])
+def test_nothing_else_to_look_at(start, path):
+    response = start().get(path, headers={"Authorization": ""})
+    assert response.status_code in (404, 405)
+
+
+@pytest.fixture
+def page(tmp_path):
+    (tmp_path / "index.html").write_text("<title>Mask</title>")
+    return tmp_path
+
+
+def test_the_page_needs_no_token_but_the_right_host(start, page):
+    client = start(page=page)
+    response = client.get("/", headers={"Authorization": ""})
+    assert (response.status_code, response.text) == (200, "<title>Mask</title>")
+    assert "default-src 'none'" in response.headers["content-security-policy"]
+    assert client.get("/", headers={"Host": "evil.example"}).status_code == 403
+    assert client.post("/", headers={"Authorization": ""}).status_code == 401
+    assert hide(client)["text"] == HIDDEN
+
+
+def test_corrections(start):
     client = start()
-    assert client.get(path, headers={"Authorization": ""}).status_code == 401
-    assert client.get(path).status_code in (404, 405)
+    text = f"Sana 😀 says call {PHONE}, not {CNIC}. sana agrees, Sanaullah not."
+    body = {"text": text, "also": [{"text": "Sana", "kind": "PERSON"}], "leave": [PHONE]}
+    hidden = client.post("/mask", json=body).json()
+    assert hidden["text"] == (
+        f"[PERSON_1] 😀 says call {PHONE}, not [CNIC_1]. [PERSON_2] agrees, [PERSON_1]ullah not."
+    )
+    answer = {"session": hidden["session"], "text": "[PERSON_1], [PERSON_2]"}
+    assert client.post("/restore", json=answer).json() == {"text": "Sana, sana"}
+
+
+@pytest.mark.parametrize(
+    "wrong",
+    [
+        {"also": [{"text": "a", "kind": "PERSON"}]},
+        {"also": [{"text": "Sana", "kind": "LABEL_LOOKALIKE"}]},
+        {"also": [{"text": "Sana"}]},
+        {"also": [{"text": "Sana", "kind": "PERSON"}] * 101},
+        {"leave": ["x"] * 101},
+        {"leave": [5]},
+    ],
+)
+def test_corrections_that_make_no_sense(start, wrong):
+    response = start().post("/mask", json={"text": TEXT, **wrong})
+    assert response.json()["error"] == "not_understood"
 
 
 @pytest.mark.parametrize(

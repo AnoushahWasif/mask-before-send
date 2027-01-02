@@ -9,11 +9,14 @@ from collections.abc import AsyncIterator, Callable
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import asynccontextmanager
 from dataclasses import dataclass
+from pathlib import Path
 from threading import BoundedSemaphore
+from typing import Annotated, Literal
 
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse, StreamingResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field
 
 from ..masking import Masked, StreamRestorer, mask, restore
@@ -23,6 +26,9 @@ from .model import ModelProblem, Ollama
 from .sessions import Sessions
 
 log = logging.getLogger("mask_before_send")
+
+# Built from web/, see the README.
+PAGE = Path(__file__).parent / "page"
 
 
 @dataclass(frozen=True)
@@ -47,8 +53,15 @@ class Body(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True)
 
 
+class Also(Body):
+    text: str = Field(min_length=2, max_length=500)
+    kind: Literal["PERSON", "ADDRESS", "PK_PHONE", "PK_ACCOUNT", "OTHER"]
+
+
 class MaskRequest(Body):
     text: str = Field(min_length=1)
+    also: list[Also] = Field(default=[], max_length=100)
+    leave: list[Annotated[str, Field(max_length=500)]] = Field(default=[], max_length=100)
 
 
 class RestoreRequest(Body):
@@ -78,9 +91,10 @@ def create_app(
     token: str,
     port: int,
     ollama: Ollama,
-    hide: Callable[[str], Masked] = mask,
+    hide: Callable[..., Masked] = mask,
     names_hidden: bool = True,
     limits: Limits = Limits(),  # noqa: B008 - frozen
+    page: Path = PAGE,
 ) -> FastAPI:
     sessions = Sessions(limits.keep_seconds, limits.sessions)
     # One at a time: the name model takes all the cores it can get anyway.
@@ -101,7 +115,7 @@ def create_app(
         await ollama.close()
 
     app = FastAPI(lifespan=lifespan, docs_url=None, redoc_url=None, openapi_url=None)
-    app.add_middleware(Guard, token=token, port=port, most_bytes=limits.characters * 6 + 1_000)
+    app.add_middleware(Guard, token=token, port=port, most_bytes=limits.characters * 12 + 1_000)
 
     @app.exception_handler(Refused)
     async def refused(_: Request, error: Refused) -> JSONResponse:
@@ -122,10 +136,10 @@ def create_app(
             raise Refused(404, "forgotten", "These details were forgotten. Hide the text again.")
         return masked
 
-    async def hide_in_worker(text: str) -> Masked:
+    async def hide_in_worker(text: str, also: dict[str, str], leave: set[str]) -> Masked:
         if not room.acquire(blocking=False):
             raise Refused(503, "busy", "Still working on earlier texts. Try again in a moment.")
-        job = worker.submit(hide, text)
+        job = worker.submit(hide, text, also=also, leave=leave)
         # A thread can't be stopped, so one that takes too long keeps its place until it ends.
         job.add_done_callback(lambda _: room.release())
         try:
@@ -142,7 +156,9 @@ def create_app(
     async def hide_text(request: MaskRequest) -> MaskResponse:
         check_length(request.text)
         began = time.monotonic()
-        masked = await hide_in_worker(request.text)
+        masked = await hide_in_worker(
+            request.text, {one.text: one.kind for one in request.also}, set(request.leave)
+        )
         kinds = Counter(found.kind for found in masked.finds)
         log.info("hid %s in %.1f s", dict(kinds) or "nothing", time.monotonic() - began)
         return MaskResponse(
@@ -205,6 +221,8 @@ def create_app(
 
         return StreamingResponse(lines(), media_type="application/x-ndjson")
 
+    if (page / "index.html").is_file():
+        app.mount("/", StaticFiles(directory=page, html=True))
     return app
 
 
