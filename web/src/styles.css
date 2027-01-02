@@ -1,0 +1,65 @@
+:root {
+  color-scheme: light dark;
+  --ground: light-dark(#e9edf0, #11161a);
+  --sheet: light-dark(#ffffff, #1a2127);
+  --ink: light-dark(#14202a, #e6ecf0);
+  --soft: light-dark(#51606c, #9fb0bc);
+  --line: light-dark(#c9d2d9, #33404a);
+  --edge: light-dark(#73828e, #6f808d);
+  --bar: light-dark(#14202a, #dfe7ec);
+  --on-bar: light-dark(#ffffff, #11161a);
+  --marker: light-dark(#ffe27a, #6b5410);
+  --go: light-dark(#0a6a5b, #58c9b3);
+  --on-go: light-dark(#ffffff, #08231e);
+  --bad: light-dark(#a3201d, #ff9d94);
+  --focus: light-dark(#1559d6, #8fbcff);
+  font: 16px/1.55 system-ui, 'Segoe UI', sans-serif;
+  color: var(--ink);
+  background: var(--ground);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
+h1 { font-size: 1.35rem; font-weight: 650; letter-spacing: -0.01em; }
+h2 { font-size: 1.1rem; font-weight: 650; }
+h3 { font-size: 0.95rem; font-weight: 600; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; max-width: 1120px; margin: 0 auto; padding: 22px 18px 14px; }
+header p, small { color: var(--soft); font-size: 0.9rem; }
+main { display: grid; gap: 16px; max-width: 1120px; margin: 0 auto; padding: 0 18px 48px; align-items: start; }
+.card { display: grid; gap: 14px; min-width: 0; padding: 18px; background: var(--sheet); border-radius: 6px; }
+.head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+
+/* A detail that was blacked out, like on paper. */
+.bar { padding: 0.08em 0.4em; border-radius: 2px; background: var(--bar); color: var(--on-bar); font: 600 0.86em/1.5 ui-monospace, Consolas, monospace; white-space: nowrap; }
+h1 .bar { font: inherit; }
+.found { padding: 0.05em 0.1em; background: var(--marker); color: inherit; }
+
+/* Each line finds its own direction, so Urdu and English can be in one text. */
+.text { white-space: pre-wrap; overflow-wrap: anywhere; unicode-bidi: plaintext; text-align: start; line-height: 1.9; }
+.text[dir] { unicode-bidi: isolate; }
+.answer { padding-inline-start: 14px; border-inline-start: 3px solid var(--go); }
+
+form { display: grid; gap: 12px; justify-items: start; }
+label { display: grid; gap: 6px; width: 100%; font-weight: 600; font-size: 0.95rem; }
+textarea, input, select { width: 100%; min-height: 46px; padding: 10px 12px; border: 1px solid var(--edge); border-radius: 4px; background: var(--sheet); color: inherit; font: inherit; font-weight: 400; }
+textarea { resize: vertical; line-height: 1.7; }
+button { min-height: 46px; padding: 8px 18px; border: 1px solid var(--edge); border-radius: 4px; background: var(--sheet); color: inherit; font: inherit; font-weight: 600; cursor: pointer; }
+button:hover:enabled { border-color: var(--ink); }
+button:disabled { opacity: 0.55; cursor: default; }
+.primary { background: var(--go); border-color: var(--go); color: var(--on-go); }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.card > button { justify-self: start; }
+.buttons { display: flex; flex-wrap: wrap; gap: 10px; }
+.problem { color: var(--bad); }
+.warning { padding: 10px 12px; border-radius: 4px; background: var(--marker); }
+
+.details { list-style: none; }
+.details li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 8px 0; border-top: 1px solid var(--line); }
+.details bdi { flex: 1 1 80px; text-align: left; min-width: 0; overflow-wrap: anywhere; }
+
+@media (min-width: 860px) {
+  main { grid-template-columns: 1fr 1fr; }
+  main > :only-child { grid-column: 1 / -1; }
+  .missed { grid-template-columns: 2fr 1fr; align-items: end; }
+  .missed > .problem { grid-column: 1 / -1; }
+}
