@@ -106,11 +106,11 @@ class PhoneRecognizer(TextRecognizer):
     def find(self, text: str) -> list[tuple[int, int, float]]:
         found = []
         for match in self._MOBILE.finditer(text):
-            start, end = match.span()
+            start, end = _without_bracket(match)
             certain = match["prefix"] or word_nearby(self._CONTEXT, text, start, end)
             found.append((start, end, LIKELY if certain else UNLIKELY))
         for match in self._LANDLINE.finditer(text):
-            start, end = match.span()
+            start, end = _without_bracket(match)
             digits = sum(c.isdigit() for c in text[match.start("area") : end])
             if digits not in (9, 10):
                 continue
@@ -121,6 +121,12 @@ class PhoneRecognizer(TextRecognizer):
             )
             found.append((start, end, LIKELY if certain else UNLIKELY))
         return found
+
+
+def _without_bracket(match: re.Match[str]) -> tuple[int, int]:
+    """Leaves out a bracket around the whole number, but not the one in "(042) 35000000"."""
+    start, end = match.span()
+    return (start + 1 if match[0][0] == "(" and ")" not in match[0] else start), end
 
 
 class AccountRecognizer(NamedNumberRecognizer):
