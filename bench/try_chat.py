@@ -1,12 +1,13 @@
 """Ask a real model through the service, and see whether the details come back in the answer.
 
-Needs Ollama and the names extra: python bench/try_chat.py qwen3:4b
+Needs Ollama and the names extra: python bench/try_chat.py qwen3:4b-instruct
 Every person, number and address is made up.
 """
 
 import json
 import sys
 import time
+from difflib import SequenceMatcher
 
 from fastapi.testclient import TestClient
 
@@ -80,7 +81,7 @@ ASKS = [
 
 def main(model: str) -> None:
     app = create_app("t", 8765, Ollama("http://127.0.0.1:11434", model, 600))
-    wanted_in_all = back_in_all = 0
+    wanted_in_all = back_in_all = repeated = 0
     print(f"## {model}\n")
     with TestClient(
         app, base_url="http://127.0.0.1:8765", headers={"Authorization": "Bearer t"}
@@ -100,11 +101,18 @@ def main(model: str) -> None:
             print(f"Sent:\n\n```\n{hidden['text']}\n```\n\nShown:\n\n```\n{answer}\n```\n")
             if left:
                 print(f"**Not hidden:** {left}\n")
+            # Repeating the question brings every detail back without being an answer.
+            if SequenceMatcher(None, text, answer, autojunk=False).ratio() > 0.9:
+                repeated += 1
+                print("**Only repeated the question.**\n")
             if "[" in answer:
                 print("**Brackets left in the answer.**\n")
             if "error" in lines[-1]:
                 print(f"**Ended with {lines[-1]['error']}.**\n")
-    print(f"**{model}: {back_in_all} of {wanted_in_all} details came back.**\n")
+    print(
+        f"**{model}: {back_in_all} of {wanted_in_all} details came back. "
+        f"{repeated} of {len(ASKS)} answers only repeated the question.**\n"
+    )
     if back_in_all == 0:
         sys.exit("nothing came back")
 

@@ -16,7 +16,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        model: ["qwen3:4b", "gemma3:4b"]
+        model: ["qwen3:4b-instruct", "gemma3:4b"]
     services:
       ollama:
         image: ollama/ollama@sha256:668c3d617fb5909328accbb74eb435e2fde5573a6b8227636c6d90fa0abf52b5 # 0.40.26
