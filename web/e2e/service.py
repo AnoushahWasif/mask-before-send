@@ -1,4 +1,4 @@
-"""The real service for the browser test, with made-up names and a model that only repeats labels."""
+"""The real service for the browser test, with made-up names and a fake model."""
 
 import asyncio
 import json
