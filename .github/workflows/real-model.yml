@@ -4,7 +4,7 @@ name: Real model
 on:
   workflow_dispatch:
   pull_request:
-    paths: ["src/mask_before_send/service/model.py", "bench/try_chat.py", ".github/workflows/real-model.yml"]
+    paths: ["src/mask_before_send/service/model.py", "bench/try_chat.py", "web/real/**", "web/real.config.ts", ".github/workflows/real-model.yml"]
 
 permissions:
   contents: read
@@ -30,3 +30,43 @@ jobs:
       - run: curl -fsS http://127.0.0.1:11434/api/pull -d '{"model":"${{ matrix.model }}","stream":false}'
       - run: uv run --no-sync python bench/try_chat.py "${{ matrix.model }}" | tee -a "$GITHUB_STEP_SUMMARY"
         shell: bash
+
+  # The README's own steps, in a browser, with nothing faked.
+  page:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    services:
+      ollama:
+        image: ollama/ollama@sha256:668c3d617fb5909328accbb74eb435e2fde5573a6b8227636c6d90fa0abf52b5 # 0.40.26
+        ports: ["127.0.0.1:11434:11434"]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - run: uv sync --frozen --extra names --extra api
+      - run: npm ci && npm run build
+        working-directory: web
+      - run: curl -fsS http://127.0.0.1:11434/api/pull -d '{"model":"qwen3:4b-instruct","stream":false}'
+      - run: npx playwright install --with-deps --only-shell chromium
+        working-directory: web
+      - name: Start it the way the README says, then use it
+        shell: bash
+        run: |
+          log="$RUNNER_TEMP/service.log"
+          PYTHONUNBUFFERED=1 uv run --no-sync mask-before-send > "$log" 2>&1 &
+          for _ in $(seq 300); do grep -q '^Open http' "$log" && break; sleep 1; done
+          PAGE_ADDRESS=$(sed -n 's/^Open //p' "$log")
+          if [ -z "$PAGE_ADDRESS" ]; then cat "$log"; exit 1; fi
+          export PAGE_ADDRESS
+          npm --prefix web run real | tee -a "$GITHUB_STEP_SUMMARY"
+          # What the log says has to be counts only.
+          ! grep -E 'Bilal|Ayesha|35202|0300|عائشہ' "$log"
+      - if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: real-page
+          path: web/real-results

@@ -16,4 +16,5 @@ node_modules/
 # Built from web/
 src/mask_before_send/service/page/
 test-results/
+real-results/
 playwright-report/
