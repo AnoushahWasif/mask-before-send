@@ -91,3 +91,19 @@ def test_long_hostile_text_is_quick(piece):
     started = time.perf_counter()
     recognizer.analyze(text, ["PK_PHONE"])
     assert time.perf_counter() - started < 5
+
+
+@pytest.mark.parametrize(
+    ("text", "number"),
+    [
+        ("Usman Ali (0304-0000000) called", "0304-0000000"),
+        ("Usman Ali (+92 304 0000000) called", "+92 304 0000000"),
+        ("Office (042-35000000), ask for Hira", "042-35000000"),
+        ("Office (042) 35000000, ask for Hira", "(042) 35000000"),
+        ("Call (0304) 0000000 now", "(0304) 0000000"),
+        ("Office ((042) 35000000)", "(042) 35000000"),
+    ],
+)
+def test_takes_only_a_bracket_that_belongs_to_the_number(text, number):
+    [(start, end, _)] = PhoneRecognizer().find(text)
+    assert text[start:end] == number
