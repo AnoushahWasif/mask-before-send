@@ -2,7 +2,7 @@
 
 Hide personal details before text goes to an AI, and put them back in the answer. Runs on your own computer, for English, Roman Urdu and Urdu.
 
-**Early days.** Finding, hiding and restoring work from Python. There is no app yet. The design is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
+**Early days.** Finding, hiding and restoring work from Python and through a small local service. There is no web page yet. The design is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 ## What it finds so far
 
@@ -17,7 +17,7 @@ Hide personal details before text goes to an AI, and put them back in the answer
 | Email addresses | |
 | Names of people | Needs the language model, see below |
 
-The API and the web page come next.
+The web page comes next.
 
 ## Use it from Python
 
@@ -41,6 +41,25 @@ restore(answer, masked.labels)  # "I'll call 0300-0000000 about 35202-0000000-0.
 
 Without the model, `mask` stops with an error, because names would be left visible. To accept that, use `mask(text, RULES)`.
 
+## Use it as a service
+
+```
+uv sync --extra names --extra api
+ollama pull qwen3:4b-instruct
+uv run mask-before-send
+```
+
+It prints an address and a token that changes at every start, and only answers on this computer. Every request is a `POST` with JSON and `Authorization: Bearer <token>`.
+
+| Path | Send | Get |
+|---|---|---|
+| `/mask` | `{"text": ...}` | the text with labels, what was found, and a session id |
+| `/restore` | `{"session": ..., "text": ...}` | an answer from any AI with the details back in it |
+| `/chat` | `{"session": ...}` | a local model's answer, restored while it is written, one JSON object per line |
+| `/forget` | `{"session": ...}` | the details are forgotten now, not after 30 minutes |
+
+The model gets the text as `/mask` showed it and nothing else. If hiding fails, nothing is returned or sent.
+
 ## How much it misses
 
 On a test set that was locked away while the tool was built, and scored once:
@@ -60,7 +79,7 @@ It will miss some details. Look at the result before you send it.
 ## Run the tests
 
 ```
-uv sync
+uv sync --extra api
 uv run pytest
 ```
 

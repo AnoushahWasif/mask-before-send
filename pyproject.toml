@@ -13,6 +13,14 @@ dependencies = [
 [project.optional-dependencies]
 # Finds names. Large, because it brings PyTorch.
 names = ["gliner>=0.2.29", "torch>=2.6"]
+api = [
+    "fastapi>=0.120",
+    "httpx>=0.28",
+    "uvicorn>=0.38",
+]
+
+[project.scripts]
+mask-before-send = "mask_before_send.service.start:main"
 
 [dependency-groups]
 dev = [

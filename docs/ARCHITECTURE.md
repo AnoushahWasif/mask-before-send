@@ -36,7 +36,8 @@ flowchart LR
 | Library (`mask_before_send`) | `mask(text)` and `restore(text, labels)`, usable in any Python program |
 | `POST /mask` | Labelled text, what was found and where, and a session id |
 | `POST /restore` | Puts the details back into an answer pasted from any AI chat |
-| `POST /chat` | Masks, asks the model, and streams the restored answer. Refuses if masking failed |
+| `POST /chat` | Takes a session id, sends the model exactly the labelled text that `/mask` returned, and streams the restored answer |
+| `POST /forget` | Forgets a session's details now. They are also forgotten after 30 minutes, or when 50 newer texts came in |
 | Web page (React, TypeScript) | Highlights what was found; add a missed name or undo a wrong one, and see exactly what would be sent |
 
 Restoring a stream is the tricky part: a label can arrive in pieces (`[PER`, then `SON_1]`), so the end of the text is held back until it can't be a label.
@@ -72,11 +73,12 @@ CNIC (with or without dashes, Urdu digits), Pakistani IBAN (checksum tested), mo
 
 | Threat | Example | Answer |
 |---|---|---|
-| Spoofing | Another website calls the service on localhost | Random token per start, Host and Origin checked |
+| Spoofing | Another website calls the service on localhost | Random token per start, Host and Origin checked, no CORS headers, only listens on 127.0.0.1 |
 | Tampering | The text already contains `[PERSON_1]` | Labels already in the text are escaped, so they can't pull out a real name |
 | Repudiation | "Was this hidden?" | Local log of counts and times, never the details |
-| Information disclosure | Details end up in logs, errors or on disk | Label list only in memory and expires; tests search logs and errors for planted details |
-| Denial of service | A huge text | Size and time limits |
+| Information disclosure | Details end up in logs, errors or on disk | Label list only in memory and expires; tests search logs and errors for planted details. Error answers never repeat what was sent |
+| Information disclosure | The model isn't really local | Only loopback addresses, no proxies or redirects, and Ollama's cloud models are refused by name |
+| Denial of service | A huge text | Size and time limits, at most 4 texts waiting. A text that hangs can't be stopped, it holds its place until it ends |
 | Elevation | The model's answer contains HTML or a link that carries a restored detail out | Answer shown as plain text: no HTML, images or clickable links |
 
 ## Limits to say out loud

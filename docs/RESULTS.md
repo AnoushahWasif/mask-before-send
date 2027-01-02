@@ -75,3 +75,19 @@ The first one is used. False alarms include addresses the GLiNER models and the 
 Then 30 settings of that model, still on the tuning set. Asking for "person name" with a least score of 0.3 missed 3 names with 4 false alarms, and 0.4 gave the same. That is what the tool uses.
 
 `bench/try_names.py` repeats this. The Name models job in CI runs it by hand.
+
+## With a real model, 2 Jan 2027
+
+Ten questions in three languages, hidden, answered by a small model in Ollama, and restored, on a GitHub machine without a graphics card. Each useful answer needs certain details, 24 in all.
+
+| Model | Details back in the answer | What went wrong |
+|---|---|---|
+| gemma3:4b | 23 of 24 | Left out a name once. Two answers in Urdu missed the point |
+| qwen3:4b-instruct | 22 of 24 | Left out the name in two messages, in Roman Urdu and in Urdu |
+
+- No label was changed in a way that couldn't be restored.
+- With my first instructions to the model, 24 of 24 came back, and that was worthless: most answers only repeated the question. The instructions now ask for an answer, and the script points out repeats.
+- Plain `qwen3:4b` thinks out loud first and was still not done after ten minutes.
+- Ten questions say whether the labels survive, not which model is better. One run each, and answers change between runs.
+
+`bench/try_chat.py` runs it.
