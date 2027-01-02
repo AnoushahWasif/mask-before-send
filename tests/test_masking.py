@@ -123,3 +123,31 @@ def test_a_big_list_of_details_is_quick():
     assert restore(masked.text, masked.labels) == text
     assert len(masked.labels) == 10_000
     assert time.perf_counter() - started < 10
+
+
+def test_what_a_person_adds_is_hidden_everywhere():
+    masked = mask("PIN 4821, yes 4821", also={"4821": "OTHER"})
+    assert masked.text == "PIN [DETAIL_1], yes [DETAIL_1]"
+    assert restore(masked.text, masked.labels) == "PIN 4821, yes 4821"
+
+
+def test_leaving_a_detail_only_counts_for_exactly_that_detail():
+    assert mask(f"{PHONE} {CNIC}", leave={PHONE}).text == f"{PHONE} [CNIC_1]"
+    assert mask(f"{PHONE} {CNIC}", leave={PHONE[:5], "", " "}).text == "[PHONE_1] [CNIC_1]"
+
+
+def test_hiding_wins_over_leaving():
+    assert mask(f"call {PHONE}", also={PHONE: "PK_PHONE"}, leave={PHONE}).text == "call [PHONE_1]"
+    assert mask(f"call {PHONE} x", also={f"{PHONE} x": "OTHER"}, leave={PHONE}).text[:6] == "call ["
+
+
+def test_a_label_lookalike_cannot_be_left():
+    masked = mask(f"[CNIC_1] {CNIC}", leave={"[CNIC_1]"})
+    assert restore(masked.text, masked.labels) == f"[CNIC_1] {CNIC}"
+    assert "[TEXT_1]" in masked.text
+
+
+@given(TEXTS, st.lists(PIECES, max_size=3), st.lists(PIECES, max_size=3))
+def test_corrections_never_break_restoring(text, also, leave):
+    masked = mask(text, also=dict.fromkeys(also, "OTHER"), leave=leave)
+    assert restore(masked.text, masked.labels) == text
