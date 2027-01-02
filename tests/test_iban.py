@@ -46,6 +46,11 @@ def test_mistyped_iban_is_still_hidden(iban):
     assert found(f"IBAN {iban}, thanks") == [(iban, LIKELY)]
 
 
+def test_mistyped_bank_identifier_with_a_digit_is_still_hidden():
+    iban = "PK36 5CBL 0000 0011 2345 6702"
+    assert found(f"IBAN {iban}, thanks") == [(iban, LIKELY)]
+
+
 @pytest.mark.parametrize(
     "text",
     [
